@@ -1,0 +1,57 @@
+[
+  {
+    "passage_id": 1,
+    "text": "The concept of degrowth has re-entered mainstream policy discourse with a ferocity that its proponents argue is commensurate with the ecological crisis confronting humanity. Unlike steady-state economics, which seeks a stable throughput of resources, degrowth explicitly advocates for a planned reduction in economic activity in wealthy nations—a contraction calibrated to bring resource consumption within planetary boundaries while redistributing the gains of reduced working hours and enhanced public goods. Critics from both the left and the right find the proposition electorally toxic and economically incoherent; yet the degrowth literature has grown sophisticated in its rejoinders. The Hicksian-income framework, deployed by orthodox economists to rebut degrowth, holds that sustainable income is the maximum one can consume while leaving capital—including natural capital—intact. Degrowthers invert this logic: because natural capital is genuinely irreplaceable (no manufactured capital substitutes for a stable atmosphere or functioning biosphere), the Hicksian calculus itself demands contraction when the depreciation of natural capital is honestly accounted for. The debate thus pivots on a single contested empirical question: are the productive services of natural capital substitutable, and if so, to what degree? A more radical strand within the degrowth movement draws on post-colonial theory to argue that \"growth\" has always been a mechanism of extraction—first territorial, then financial—that transfers value from periphery to core. In this reading, GDP growth in the Global North is structurally predicated on the ecological and labour-surplus of the Global South; degrowth in the North is therefore not austerity but restitution. This framing has attracted fierce pushback from development economists who argue that it romanticises subsistence and forecloses the aspirations of populations that have legitimate claims to material improvement. Empirically, the case studies invoked by degrowth advocates—Cuba's \"Special Period,\" Kerala's high-HDI/low-GDP model, and the post-war European reconstruction—are all contested. Each exhibits a confound that complicates causal inference: Cuba's contraction was involuntary and imposed severe welfare losses before social indicators stabilised; Kerala's achievements occurred within a larger Indian economy growing at 7%, providing remittances and fiscal transfers; post-war reconstruction conflates the rebuilding of physical capital with genuine degrowth. What degrowthers need but have not yet produced is a credible large-scale implementation mechanism that does not rely on authoritarian enforcement or on the happy accident of crisis.",
+    "used_by_questions": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "passage_id": 2,
+    "text": "In the philosophy of mind, the \"hard problem\" of consciousness—as David Chalmers coined it—distinguishes the explanatory gap that yawns between any complete functional account of neural processing and the first-person phenomenal character of experience. Explaining why there is \"something it is like\" to see red, or feel pain, seems to require more than mapping neural correlates: it requires bridging an ontological chasm between the objective and the subjective. Physicalists have responded with eliminativist, illusionist, and higher-order representational theories, each attempting to dissolve rather than cross the chasm. The illusionist position, associated with Keith Frankish, holds that phenomenal consciousness as ordinarily conceived—with its intrinsic, non-representational \"qualia\"—simply does not exist. What we mistake for raw feel is itself a higher-order representation whose content is systematically misleading. Critics charge that illusionism is self-undermining: if the illusion of phenomenal experience is itself something it is like to undergo, the hard problem resurfaces at the level of the illusion. Frankish's response is that this objection conflates the representation with the represented: there need be no phenomenal character to the representing state itself. Integrated Information Theory (IIT), by contrast, takes phenomenology with full seriousness and attempts to derive the properties of consciousness mathematically from a measure of irreducible causal power (Φ). A system is conscious to the degree that it cannot be decomposed into non-interacting parts without loss of information. IIT predicts, controversially, that the cerebellum—with its highly modular, largely feedforward architecture—is nearly unconscious despite containing four times as many neurons as the cortex, and that certain simple recurrent networks could be more conscious than complex feedforward deep-learning architectures. The recent signatories to the \"New York Declaration on Animal Consciousness\" have pushed the debate toward practical ethics: if consciousness is likely distributed across taxa well beyond mammals—encompassing fish, cephalopods, and possibly certain arthropods—the moral calculus of how billions of animals are raised and slaughtered demands urgent revision. Whether IIT or any rival theory ever achieves consensus, the ethical implications of even a probabilistic attribution of sentience are profound and, advocates argue, cannot await scientific resolution.",
+    "used_by_questions": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ]
+  },
+  {
+    "passage_id": 3,
+    "text": "The grouped bar chart shows the revenue (I Crore) of five companies in FY 2022 and FY 2023.",
+    "used_by_questions": [
+      "25",
+      "26",
+      "27",
+      "28",
+      "29"
+    ]
+  },
+  {
+    "passage_id": 4,
+    "text": "The line chart shows India's monthly exports and imports (USD Billion) throughout 2023.",
+    "used_by_questions": [
+      "30",
+      "31",
+      "32",
+      "33",
+      "34"
+    ]
+  },
+  {
+    "passage_id": 5,
+    "text": "Pie charts show GDP composition (%) in 2018 and 2023. Total GDP: I180 Lakh Crore (2018) and I260 Lakh Crore (2023).",
+    "used_by_questions": [
+      "35",
+      "36",
+      "37",
+      "38"
+    ]
+  }
+]

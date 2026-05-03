@@ -1,0 +1,65 @@
+[
+  {
+    "passage_id": 1,
+    "text": "The deployment of algorithmic systems in high-stakes public decision-making—bail determinations, welfare eligibility, university admissions, and parole hearings—has provoked a growing jurisprudential debate about the meaning of \"due process\" in an age of computational governance. Proponents argue that algorithms eliminate the capricious variability of human judgment: a recidivism-risk model treats all defendants identically given the same inputs, whereas a human judge carries implicit biases, fatigue effects, and the documented tendency to grant parole more favourably immediately after lunch. The algorithm, on this view, is not a threat to fairness but its most reliable guarantor. Critics respond that this framing confuses consistency with justice. An algorithm trained on historical criminal-justice data will inherit the racial and socioeconomic disparities encoded in that data; it will then reproduce those disparities with mathematical precision and confer upon them the spurious authority of objectivity. The COMPAS recidivism tool, used across multiple US jurisdictions, was shown by ProPublica to flag Black defendants as high-risk at nearly twice the rate of White defendants with comparable criminal histories. The vendor's rebuttal—that the tool satisfied a different statistical definition of fairness—illustrated the deeper problem: \"fairness\" is not a single quantity but a family of mutually incompatible mathematical criteria, and no algorithm can simultaneously optimise all of them. A subtler concern involves the epistemology of contestation. When a human judge errs, the reasoning is (in principle) legible: it can be challenged, explained, appealed. When a black-box model outputs a risk score, the adversarial procedure—a cornerstone of common-law justice—has no object to interrogate. Explainability mandates, such as those enshrined in the EU's General Data Protection Regulation, require that automated decisions be accompanied by \"meaningful information about the logic involved,\" yet courts have been sceptical that post-hoc explanation methods faithfully represent the model's actual computations. The most radical critics argue that the problem is not technical but political: algorithmic governance shifts discretion from accountable public officials to private vendors whose systems are protected as trade secrets. This opacity forecloses democratic contestation of the very categories on which public decisions rest. The solution, they argue, is not better algorithms but a deliberate circumscription of domains in which algorithmic decision-making is permissible—a position that puts them in tension with the efficiency imperatives driving procurement decisions across most governments.",
+    "used_by_questions": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "passage_id": 2,
+    "text": "Urban heat islands (UHIs) are a well-documented consequence of large-scale land-cover transformation. As cities replace vegetated surfaces with impervious ones—asphalt, concrete, glass—they disrupt the local energy balance in ways that elevate surface and near-surface air temperatures by 1–4°C relative to surrounding rural areas. The mechanism is threefold: dark surfaces absorb more solar radiation; the absence of vegetation eliminates the latent-heat pathway through evapotranspiration; and the urban canyon geometry traps outgoing longwave radiation. The result is not merely thermal discomfort but a measurable excess of heat-related mortality, particularly among the elderly, the very young, and those without access to air-conditioning—whose operation, paradoxically, intensifies the UHI by expelling waste heat into the urban atmosphere. Mitigation strategies fall into two broad categories: surface albedo modification and urban greening. White or reflective roofs and pavements increase the proportion of incoming solar radiation that is reflected rather than absorbed, directly reducing the surface energy budget. Urban greening—street trees, green roofs, constructed wetlands—restores the evapotranspiration pathway and additionally provides shade, reducing direct solar exposure at street level. Meta-analytic reviews suggest that urban trees can reduce local air temperatures by 0.5–2°C under canopy, with greater effects in arid than in humid climates, where the vapour-pressure deficit driving evaporation is larger. The equity dimensions of UHI are underappreciated. Studies across US, European, and Asian cities consistently show that low-income and minority neighbourhoods experience higher UHI intensities, attributable to lower canopy cover, higher building densities, and greater proximity to heat-generating land uses. The historical legacy of \"redlining\"—the systematic denial of mortgage finance to minority neighbourhoods in the mid-twentieth century United States—has been directly linked to present-day tree-cover deficits, since investment in street trees tracked home values, which redlining suppressed. Addressing UHI therefore requires not merely technical interventions but an explicit commitment to spatial equity in the allocation of urban greening investment. Emerging research on \"cool corridors\"—continuous chains of vegetated and permeable surfaces linking parks and water bodies—suggests that the benefits of urban greening are non-linear: connected green networks generate greater cooling per unit area than isolated patches, because they allow cooled air to advect into surrounding streets. This spatial-planning insight has practical implications for priority-setting: investment in greening should be structured to complete connectivity gaps rather than add isolated trees in already-canopied neighbourhoods.",
+    "used_by_questions": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ]
+  },
+  {
+    "passage_id": 3,
+    "text": "The line chart shows enrolment (in Lakh students) across five streams from 2018 to 2023. Study carefully and answer Q25–Q29.",
+    "used_by_questions": [
+      "25",
+      "26",
+      "27",
+      "28",
+      "29"
+    ]
+  },
+  {
+    "passage_id": 4,
+    "text": "The grouped bar chart shows the operating margin (%) of 6 companies in FY 2022 and FY 2023.",
+    "used_by_questions": [
+      "30",
+      "31",
+      "32",
+      "33",
+      "34"
+    ]
+  },
+  {
+    "passage_id": 5,
+    "text": "Donut charts show portfolio allocation (%) in 2020 and 2024. Total portfolio value: I50 Lakh (2020) and I80 Lakh (2024).",
+    "used_by_questions": [
+      "35",
+      "36",
+      "37",
+      "38"
+    ]
+  },
+  {
+    "passage_id": 6,
+    "text": "Directions: Eight players — Amar, Bina, Chetan, Deepa, Elan, Farida, Gopal, Hema — are seeded 1 through 8 in a chess tournament (seed 1 = highest). The following constraints apply: C1. Amar's seed is higher (numerically smaller) than Bina's seed. C2. Chetan is seeded 3rd or 5th. C3. Deepa is seeded exactly two places below Elan (e.g., if Elan = 2, Deepa = 4). C4. Farida is seeded in an even position. C5. Gopal is seeded 1st or 2nd. C6. Hema is seeded higher (numerically smaller) than Farida. C7. Bina is not seeded 4th. C8. Elan is seeded in an odd position.",
+    "used_by_questions": [
+      "39",
+      "40"
+    ]
+  }
+]

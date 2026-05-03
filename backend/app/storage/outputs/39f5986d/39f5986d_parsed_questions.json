@@ -1,0 +1,1661 @@
+[
+  {
+    "question_number": "1",
+    "passage_id": 1,
+    "section": "VARC",
+    "module": "Reading Comprehension",
+    "paragraph": "The deployment of algorithmic systems in high-stakes public decision-making—bail determinations, welfare eligibility, university admissions, and parole hearings—has provoked a growing jurisprudential debate about the meaning of \"due process\" in an age of computational governance. Proponents argue that algorithms eliminate the capricious variability of human judgment: a recidivism-risk model treats all defendants identically given the same inputs, whereas a human judge carries implicit biases, fatigue effects, and the documented tendency to grant parole more favourably immediately after lunch. The algorithm, on this view, is not a threat to fairness but its most reliable guarantor. Critics respond that this framing confuses consistency with justice. An algorithm trained on historical criminal-justice data will inherit the racial and socioeconomic disparities encoded in that data; it will then reproduce those disparities with mathematical precision and confer upon them the spurious authority of objectivity. The COMPAS recidivism tool, used across multiple US jurisdictions, was shown by ProPublica to flag Black defendants as high-risk at nearly twice the rate of White defendants with comparable criminal histories. The vendor's rebuttal—that the tool satisfied a different statistical definition of fairness—illustrated the deeper problem: \"fairness\" is not a single quantity but a family of mutually incompatible mathematical criteria, and no algorithm can simultaneously optimise all of them. A subtler concern involves the epistemology of contestation. When a human judge errs, the reasoning is (in principle) legible: it can be challenged, explained, appealed. When a black-box model outputs a risk score, the adversarial procedure—a cornerstone of common-law justice—has no object to interrogate. Explainability mandates, such as those enshrined in the EU's General Data Protection Regulation, require that automated decisions be accompanied by \"meaningful information about the logic involved,\" yet courts have been sceptical that post-hoc explanation methods faithfully represent the model's actual computations. The most radical critics argue that the problem is not technical but political: algorithmic governance shifts discretion from accountable public officials to private vendors whose systems are protected as trade secrets. This opacity forecloses democratic contestation of the very categories on which public decisions rest. The solution, they argue, is not better algorithms but a deliberate circumscription of domains in which algorithmic decision-making is permissible—a position that puts them in tension with the efficiency imperatives driving procurement decisions across most governments.",
+    "question": "The author's characterisation of the proponents' position (paragraph 1) is best described as:",
+    "options": [
+      {
+        "label": "A",
+        "text": "wholly sympathetic — the author endorses the view that algorithms eliminate bias."
+      },
+      {
+        "label": "B",
+        "text": "selectively presented — the author summarises the argument accurately but reserves judgment pending critique."
+      },
+      {
+        "label": "C",
+        "text": "dismissive — the author treats the claim as obviously false from the outset."
+      },
+      {
+        "label": "D",
+        "text": "equivocal — the author simultaneously endorses and rejects the claim within the same paragraph."
+      }
+    ],
+    "correct_answer": "B",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "2",
+    "passage_id": 1,
+    "section": "VARC",
+    "module": "Reading Comprehension",
+    "paragraph": "The deployment of algorithmic systems in high-stakes public decision-making—bail determinations, welfare eligibility, university admissions, and parole hearings—has provoked a growing jurisprudential debate about the meaning of \"due process\" in an age of computational governance. Proponents argue that algorithms eliminate the capricious variability of human judgment: a recidivism-risk model treats all defendants identically given the same inputs, whereas a human judge carries implicit biases, fatigue effects, and the documented tendency to grant parole more favourably immediately after lunch. The algorithm, on this view, is not a threat to fairness but its most reliable guarantor. Critics respond that this framing confuses consistency with justice. An algorithm trained on historical criminal-justice data will inherit the racial and socioeconomic disparities encoded in that data; it will then reproduce those disparities with mathematical precision and confer upon them the spurious authority of objectivity. The COMPAS recidivism tool, used across multiple US jurisdictions, was shown by ProPublica to flag Black defendants as high-risk at nearly twice the rate of White defendants with comparable criminal histories. The vendor's rebuttal—that the tool satisfied a different statistical definition of fairness—illustrated the deeper problem: \"fairness\" is not a single quantity but a family of mutually incompatible mathematical criteria, and no algorithm can simultaneously optimise all of them. A subtler concern involves the epistemology of contestation. When a human judge errs, the reasoning is (in principle) legible: it can be challenged, explained, appealed. When a black-box model outputs a risk score, the adversarial procedure—a cornerstone of common-law justice—has no object to interrogate. Explainability mandates, such as those enshrined in the EU's General Data Protection Regulation, require that automated decisions be accompanied by \"meaningful information about the logic involved,\" yet courts have been sceptical that post-hoc explanation methods faithfully represent the model's actual computations. The most radical critics argue that the problem is not technical but political: algorithmic governance shifts discretion from accountable public officials to private vendors whose systems are protected as trade secrets. This opacity forecloses democratic contestation of the very categories on which public decisions rest. The solution, they argue, is not better algorithms but a deliberate circumscription of domains in which algorithmic decision-making is permissible—a position that puts them in tension with the efficiency imperatives driving procurement decisions across most governments.",
+    "question": "The COMPAS example in paragraph 2 is used primarily to:",
+    "options": [
+      {
+        "label": "A",
+        "text": "prove that all algorithmic risk tools should be immediately discontinued."
+      },
+      {
+        "label": "B",
+        "text": "illustrate how a statistically consistent tool can nonetheless produce racially disparate outcomes."
+      },
+      {
+        "label": "C",
+        "text": "demonstrate that Black defendants receive systematically harsher sentences than White defendants."
+      },
+      {
+        "label": "D",
+        "text": "support the claim that vendor transparency would eliminate disparities in algorithmic tools."
+      }
+    ],
+    "correct_answer": "B",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "3",
+    "passage_id": 1,
+    "section": "VARC",
+    "module": "Reading Comprehension",
+    "paragraph": "The deployment of algorithmic systems in high-stakes public decision-making—bail determinations, welfare eligibility, university admissions, and parole hearings—has provoked a growing jurisprudential debate about the meaning of \"due process\" in an age of computational governance. Proponents argue that algorithms eliminate the capricious variability of human judgment: a recidivism-risk model treats all defendants identically given the same inputs, whereas a human judge carries implicit biases, fatigue effects, and the documented tendency to grant parole more favourably immediately after lunch. The algorithm, on this view, is not a threat to fairness but its most reliable guarantor. Critics respond that this framing confuses consistency with justice. An algorithm trained on historical criminal-justice data will inherit the racial and socioeconomic disparities encoded in that data; it will then reproduce those disparities with mathematical precision and confer upon them the spurious authority of objectivity. The COMPAS recidivism tool, used across multiple US jurisdictions, was shown by ProPublica to flag Black defendants as high-risk at nearly twice the rate of White defendants with comparable criminal histories. The vendor's rebuttal—that the tool satisfied a different statistical definition of fairness—illustrated the deeper problem: \"fairness\" is not a single quantity but a family of mutually incompatible mathematical criteria, and no algorithm can simultaneously optimise all of them. A subtler concern involves the epistemology of contestation. When a human judge errs, the reasoning is (in principle) legible: it can be challenged, explained, appealed. When a black-box model outputs a risk score, the adversarial procedure—a cornerstone of common-law justice—has no object to interrogate. Explainability mandates, such as those enshrined in the EU's General Data Protection Regulation, require that automated decisions be accompanied by \"meaningful information about the logic involved,\" yet courts have been sceptical that post-hoc explanation methods faithfully represent the model's actual computations. The most radical critics argue that the problem is not technical but political: algorithmic governance shifts discretion from accountable public officials to private vendors whose systems are protected as trade secrets. This opacity forecloses democratic contestation of the very categories on which public decisions rest. The solution, they argue, is not better algorithms but a deliberate circumscription of domains in which algorithmic decision-making is permissible—a position that puts them in tension with the efficiency imperatives driving procurement decisions across most governments.",
+    "question": "The phrase \"spurious authority of objectivity\" (paragraph 2) implies that:",
+    "options": [
+      {
+        "label": "A",
+        "text": "objective measurements are inherently more reliable than subjective human judgment."
+      },
+      {
+        "label": "B",
+        "text": "the mathematical form of an algorithm lends it an unwarranted appearance of neutrality that masks embedded bias."
+      },
+      {
+        "label": "C",
+        "text": "algorithms lack any genuine objectivity because they are programmed by biased humans."
+      },
+      {
+        "label": "D",
+        "text": "the authority of algorithms derives from their speed and scalability rather than their accuracy."
+      }
+    ],
+    "correct_answer": "B",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "4",
+    "passage_id": 1,
+    "section": "VARC",
+    "module": "Reading Comprehension",
+    "paragraph": "The deployment of algorithmic systems in high-stakes public decision-making—bail determinations, welfare eligibility, university admissions, and parole hearings—has provoked a growing jurisprudential debate about the meaning of \"due process\" in an age of computational governance. Proponents argue that algorithms eliminate the capricious variability of human judgment: a recidivism-risk model treats all defendants identically given the same inputs, whereas a human judge carries implicit biases, fatigue effects, and the documented tendency to grant parole more favourably immediately after lunch. The algorithm, on this view, is not a threat to fairness but its most reliable guarantor. Critics respond that this framing confuses consistency with justice. An algorithm trained on historical criminal-justice data will inherit the racial and socioeconomic disparities encoded in that data; it will then reproduce those disparities with mathematical precision and confer upon them the spurious authority of objectivity. The COMPAS recidivism tool, used across multiple US jurisdictions, was shown by ProPublica to flag Black defendants as high-risk at nearly twice the rate of White defendants with comparable criminal histories. The vendor's rebuttal—that the tool satisfied a different statistical definition of fairness—illustrated the deeper problem: \"fairness\" is not a single quantity but a family of mutually incompatible mathematical criteria, and no algorithm can simultaneously optimise all of them. A subtler concern involves the epistemology of contestation. When a human judge errs, the reasoning is (in principle) legible: it can be challenged, explained, appealed. When a black-box model outputs a risk score, the adversarial procedure—a cornerstone of common-law justice—has no object to interrogate. Explainability mandates, such as those enshrined in the EU's General Data Protection Regulation, require that automated decisions be accompanied by \"meaningful information about the logic involved,\" yet courts have been sceptical that post-hoc explanation methods faithfully represent the model's actual computations. The most radical critics argue that the problem is not technical but political: algorithmic governance shifts discretion from accountable public officials to private vendors whose systems are protected as trade secrets. This opacity forecloses democratic contestation of the very categories on which public decisions rest. The solution, they argue, is not better algorithms but a deliberate circumscription of domains in which algorithmic decision-making is permissible—a position that puts them in tension with the efficiency imperatives driving procurement decisions across most governments.",
+    "question": "Which of the following best captures the \"deeper problem\" identified in the second paragraph?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Vendors deliberately design tools to produce racially biased outcomes for commercial advantage."
+      },
+      {
+        "label": "B",
+        "text": "There is no statistical method capable of detecting racial bias in algorithmic outputs."
+      },
+      {
+        "label": "C",
+        "text": "Multiple formally valid definitions of fairness are mutually exclusive, making it impossible to satisfy all simultaneously."
+      },
+      {
+        "label": "D",
+        "text": "Courts lack the technical expertise to evaluate statistical evidence presented by algorithmic vendors."
+      }
+    ],
+    "correct_answer": "C",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "5",
+    "passage_id": 1,
+    "section": "VARC",
+    "module": "Reading Comprehension",
+    "paragraph": "The deployment of algorithmic systems in high-stakes public decision-making—bail determinations, welfare eligibility, university admissions, and parole hearings—has provoked a growing jurisprudential debate about the meaning of \"due process\" in an age of computational governance. Proponents argue that algorithms eliminate the capricious variability of human judgment: a recidivism-risk model treats all defendants identically given the same inputs, whereas a human judge carries implicit biases, fatigue effects, and the documented tendency to grant parole more favourably immediately after lunch. The algorithm, on this view, is not a threat to fairness but its most reliable guarantor. Critics respond that this framing confuses consistency with justice. An algorithm trained on historical criminal-justice data will inherit the racial and socioeconomic disparities encoded in that data; it will then reproduce those disparities with mathematical precision and confer upon them the spurious authority of objectivity. The COMPAS recidivism tool, used across multiple US jurisdictions, was shown by ProPublica to flag Black defendants as high-risk at nearly twice the rate of White defendants with comparable criminal histories. The vendor's rebuttal—that the tool satisfied a different statistical definition of fairness—illustrated the deeper problem: \"fairness\" is not a single quantity but a family of mutually incompatible mathematical criteria, and no algorithm can simultaneously optimise all of them. A subtler concern involves the epistemology of contestation. When a human judge errs, the reasoning is (in principle) legible: it can be challenged, explained, appealed. When a black-box model outputs a risk score, the adversarial procedure—a cornerstone of common-law justice—has no object to interrogate. Explainability mandates, such as those enshrined in the EU's General Data Protection Regulation, require that automated decisions be accompanied by \"meaningful information about the logic involved,\" yet courts have been sceptical that post-hoc explanation methods faithfully represent the model's actual computations. The most radical critics argue that the problem is not technical but political: algorithmic governance shifts discretion from accountable public officials to private vendors whose systems are protected as trade secrets. This opacity forecloses democratic contestation of the very categories on which public decisions rest. The solution, they argue, is not better algorithms but a deliberate circumscription of domains in which algorithmic decision-making is permissible—a position that puts them in tension with the efficiency imperatives driving procurement decisions across most governments.",
+    "question": "The \"epistemology of contestation\" concern (paragraph 3) would be most directly addressed by:",
+    "options": [
+      {
+        "label": "A",
+        "text": "requiring all algorithmic tools to be open-sourced so that defendants can inspect the code."
+      },
+      {
+        "label": "B",
+        "text": "mandating that every automated decision be accompanied by a legible causal account that can be challenged in adversarial proceedings."
+      },
+      {
+        "label": "C",
+        "text": "replacing black-box models with simpler rule-based systems that do not use machine learning."
+      },
+      {
+        "label": "D",
+        "text": "allowing defendants to present counter-evidence about their personal history regardless of the algorithmic score."
+      }
+    ],
+    "correct_answer": "B",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "6",
+    "passage_id": 1,
+    "section": "VARC",
+    "module": "Reading Comprehension",
+    "paragraph": "The deployment of algorithmic systems in high-stakes public decision-making—bail determinations, welfare eligibility, university admissions, and parole hearings—has provoked a growing jurisprudential debate about the meaning of \"due process\" in an age of computational governance. Proponents argue that algorithms eliminate the capricious variability of human judgment: a recidivism-risk model treats all defendants identically given the same inputs, whereas a human judge carries implicit biases, fatigue effects, and the documented tendency to grant parole more favourably immediately after lunch. The algorithm, on this view, is not a threat to fairness but its most reliable guarantor. Critics respond that this framing confuses consistency with justice. An algorithm trained on historical criminal-justice data will inherit the racial and socioeconomic disparities encoded in that data; it will then reproduce those disparities with mathematical precision and confer upon them the spurious authority of objectivity. The COMPAS recidivism tool, used across multiple US jurisdictions, was shown by ProPublica to flag Black defendants as high-risk at nearly twice the rate of White defendants with comparable criminal histories. The vendor's rebuttal—that the tool satisfied a different statistical definition of fairness—illustrated the deeper problem: \"fairness\" is not a single quantity but a family of mutually incompatible mathematical criteria, and no algorithm can simultaneously optimise all of them. A subtler concern involves the epistemology of contestation. When a human judge errs, the reasoning is (in principle) legible: it can be challenged, explained, appealed. When a black-box model outputs a risk score, the adversarial procedure—a cornerstone of common-law justice—has no object to interrogate. Explainability mandates, such as those enshrined in the EU's General Data Protection Regulation, require that automated decisions be accompanied by \"meaningful information about the logic involved,\" yet courts have been sceptical that post-hoc explanation methods faithfully represent the model's actual computations. The most radical critics argue that the problem is not technical but political: algorithmic governance shifts discretion from accountable public officials to private vendors whose systems are protected as trade secrets. This opacity forecloses democratic contestation of the very categories on which public decisions rest. The solution, they argue, is not better algorithms but a deliberate circumscription of domains in which algorithmic decision-making is permissible—a position that puts them in tension with the efficiency imperatives driving procurement decisions across most governments.",
+    "question": "The final paragraph's argument is structurally similar to which of the following?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Arguing that a defective car should be repaired rather than recalled."
+      },
+      {
+        "label": "B",
+        "text": "Arguing that the solution to corruption in an institution is not reform but abolition of the institution itself."
+      },
+      {
+        "label": "C",
+        "text": "Arguing that democratic processes are too slow to address urgent technical problems."
+      },
+      {
+        "label": "D",
+        "text": "Arguing that private vendors are better positioned than governments to make welfare decisions."
+      }
+    ],
+    "correct_answer": "B",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "7",
+    "passage_id": 2,
+    "section": "VARC",
+    "module": "Reading Comprehension",
+    "paragraph": "Urban heat islands (UHIs) are a well-documented consequence of large-scale land-cover transformation. As cities replace vegetated surfaces with impervious ones—asphalt, concrete, glass—they disrupt the local energy balance in ways that elevate surface and near-surface air temperatures by 1–4°C relative to surrounding rural areas. The mechanism is threefold: dark surfaces absorb more solar radiation; the absence of vegetation eliminates the latent-heat pathway through evapotranspiration; and the urban canyon geometry traps outgoing longwave radiation. The result is not merely thermal discomfort but a measurable excess of heat-related mortality, particularly among the elderly, the very young, and those without access to air-conditioning—whose operation, paradoxically, intensifies the UHI by expelling waste heat into the urban atmosphere. Mitigation strategies fall into two broad categories: surface albedo modification and urban greening. White or reflective roofs and pavements increase the proportion of incoming solar radiation that is reflected rather than absorbed, directly reducing the surface energy budget. Urban greening—street trees, green roofs, constructed wetlands—restores the evapotranspiration pathway and additionally provides shade, reducing direct solar exposure at street level. Meta-analytic reviews suggest that urban trees can reduce local air temperatures by 0.5–2°C under canopy, with greater effects in arid than in humid climates, where the vapour-pressure deficit driving evaporation is larger. The equity dimensions of UHI are underappreciated. Studies across US, European, and Asian cities consistently show that low-income and minority neighbourhoods experience higher UHI intensities, attributable to lower canopy cover, higher building densities, and greater proximity to heat-generating land uses. The historical legacy of \"redlining\"—the systematic denial of mortgage finance to minority neighbourhoods in the mid-twentieth century United States—has been directly linked to present-day tree-cover deficits, since investment in street trees tracked home values, which redlining suppressed. Addressing UHI therefore requires not merely technical interventions but an explicit commitment to spatial equity in the allocation of urban greening investment. Emerging research on \"cool corridors\"—continuous chains of vegetated and permeable surfaces linking parks and water bodies—suggests that the benefits of urban greening are non-linear: connected green networks generate greater cooling per unit area than isolated patches, because they allow cooled air to advect into surrounding streets. This spatial-planning insight has practical implications for priority-setting: investment in greening should be structured to complete connectivity gaps rather than add isolated trees in already-canopied neighbourhoods.",
+    "question": "According to the passage, which of the following is NOT listed as a mechanism behind urban heat islands?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Absorption of solar radiation by dark impervious surfaces."
+      },
+      {
+        "label": "B",
+        "text": "Elimination of latent-heat release through evapotranspiration."
+      },
+      {
+        "label": "C",
+        "text": "Trapping of longwave radiation by urban canyon geometry."
+      },
+      {
+        "label": "D",
+        "text": "Reflection of shortwave radiation by glass-covered skyscrapers."
+      }
+    ],
+    "correct_answer": "D",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "8",
+    "passage_id": 2,
+    "section": "VARC",
+    "module": "Reading Comprehension",
+    "paragraph": "Urban heat islands (UHIs) are a well-documented consequence of large-scale land-cover transformation. As cities replace vegetated surfaces with impervious ones—asphalt, concrete, glass—they disrupt the local energy balance in ways that elevate surface and near-surface air temperatures by 1–4°C relative to surrounding rural areas. The mechanism is threefold: dark surfaces absorb more solar radiation; the absence of vegetation eliminates the latent-heat pathway through evapotranspiration; and the urban canyon geometry traps outgoing longwave radiation. The result is not merely thermal discomfort but a measurable excess of heat-related mortality, particularly among the elderly, the very young, and those without access to air-conditioning—whose operation, paradoxically, intensifies the UHI by expelling waste heat into the urban atmosphere. Mitigation strategies fall into two broad categories: surface albedo modification and urban greening. White or reflective roofs and pavements increase the proportion of incoming solar radiation that is reflected rather than absorbed, directly reducing the surface energy budget. Urban greening—street trees, green roofs, constructed wetlands—restores the evapotranspiration pathway and additionally provides shade, reducing direct solar exposure at street level. Meta-analytic reviews suggest that urban trees can reduce local air temperatures by 0.5–2°C under canopy, with greater effects in arid than in humid climates, where the vapour-pressure deficit driving evaporation is larger. The equity dimensions of UHI are underappreciated. Studies across US, European, and Asian cities consistently show that low-income and minority neighbourhoods experience higher UHI intensities, attributable to lower canopy cover, higher building densities, and greater proximity to heat-generating land uses. The historical legacy of \"redlining\"—the systematic denial of mortgage finance to minority neighbourhoods in the mid-twentieth century United States—has been directly linked to present-day tree-cover deficits, since investment in street trees tracked home values, which redlining suppressed. Addressing UHI therefore requires not merely technical interventions but an explicit commitment to spatial equity in the allocation of urban greening investment. Emerging research on \"cool corridors\"—continuous chains of vegetated and permeable surfaces linking parks and water bodies—suggests that the benefits of urban greening are non-linear: connected green networks generate greater cooling per unit area than isolated patches, because they allow cooled air to advect into surrounding streets. This spatial-planning insight has practical implications for priority-setting: investment in greening should be structured to complete connectivity gaps rather than add isolated trees in already-canopied neighbourhoods.",
+    "question": "The author describes air-conditioning as \"paradoxical\" in the context of UHI because:",
+    "options": [
+      {
+        "label": "A",
+        "text": "air-conditioning cools indoor spaces but simultaneously warms the outdoor urban environment."
+      },
+      {
+        "label": "B",
+        "text": "air-conditioning is most needed in the hottest months but becomes less efficient at higher outdoor temperatures."
+      },
+      {
+        "label": "C",
+        "text": "the populations most vulnerable to heat-related mortality are the least likely to own air-conditioners."
+      },
+      {
+        "label": "D",
+        "text": "air-conditioning units consume so much electricity that they contribute indirectly to greenhouse gas emissions."
+      }
+    ],
+    "correct_answer": "A",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "9",
+    "passage_id": 2,
+    "section": "VARC",
+    "module": "Reading Comprehension",
+    "paragraph": "Urban heat islands (UHIs) are a well-documented consequence of large-scale land-cover transformation. As cities replace vegetated surfaces with impervious ones—asphalt, concrete, glass—they disrupt the local energy balance in ways that elevate surface and near-surface air temperatures by 1–4°C relative to surrounding rural areas. The mechanism is threefold: dark surfaces absorb more solar radiation; the absence of vegetation eliminates the latent-heat pathway through evapotranspiration; and the urban canyon geometry traps outgoing longwave radiation. The result is not merely thermal discomfort but a measurable excess of heat-related mortality, particularly among the elderly, the very young, and those without access to air-conditioning—whose operation, paradoxically, intensifies the UHI by expelling waste heat into the urban atmosphere. Mitigation strategies fall into two broad categories: surface albedo modification and urban greening. White or reflective roofs and pavements increase the proportion of incoming solar radiation that is reflected rather than absorbed, directly reducing the surface energy budget. Urban greening—street trees, green roofs, constructed wetlands—restores the evapotranspiration pathway and additionally provides shade, reducing direct solar exposure at street level. Meta-analytic reviews suggest that urban trees can reduce local air temperatures by 0.5–2°C under canopy, with greater effects in arid than in humid climates, where the vapour-pressure deficit driving evaporation is larger. The equity dimensions of UHI are underappreciated. Studies across US, European, and Asian cities consistently show that low-income and minority neighbourhoods experience higher UHI intensities, attributable to lower canopy cover, higher building densities, and greater proximity to heat-generating land uses. The historical legacy of \"redlining\"—the systematic denial of mortgage finance to minority neighbourhoods in the mid-twentieth century United States—has been directly linked to present-day tree-cover deficits, since investment in street trees tracked home values, which redlining suppressed. Addressing UHI therefore requires not merely technical interventions but an explicit commitment to spatial equity in the allocation of urban greening investment. Emerging research on \"cool corridors\"—continuous chains of vegetated and permeable surfaces linking parks and water bodies—suggests that the benefits of urban greening are non-linear: connected green networks generate greater cooling per unit area than isolated patches, because they allow cooled air to advect into surrounding streets. This spatial-planning insight has practical implications for priority-setting: investment in greening should be structured to complete connectivity gaps rather than add isolated trees in already-canopied neighbourhoods.",
+    "question": "Which of the following, if true, would most weaken the claim about the greater cooling effectiveness of urban trees in arid climates?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Arid cities have lower average tree canopy cover than humid cities, limiting the scale of the effect."
+      },
+      {
+        "label": "B",
+        "text": "In arid cities, trees often require irrigation that increases the total water budget of the urban system."
+      },
+      {
+        "label": "C",
+        "text": "Studies showing larger UHI reductions in arid cities controlled for population density but not for tree species composition, and arid cities typically plant species with higher transpiration rates."
+      },
+      {
+        "label": "D",
+        "text": "The vapour-pressure deficit in arid cities fluctuates seasonally, peaking in summer when UHI effects are most severe."
+      }
+    ],
+    "correct_answer": "A",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "10",
+    "passage_id": 2,
+    "section": "VARC",
+    "module": "Reading Comprehension",
+    "paragraph": "Urban heat islands (UHIs) are a well-documented consequence of large-scale land-cover transformation. As cities replace vegetated surfaces with impervious ones—asphalt, concrete, glass—they disrupt the local energy balance in ways that elevate surface and near-surface air temperatures by 1–4°C relative to surrounding rural areas. The mechanism is threefold: dark surfaces absorb more solar radiation; the absence of vegetation eliminates the latent-heat pathway through evapotranspiration; and the urban canyon geometry traps outgoing longwave radiation. The result is not merely thermal discomfort but a measurable excess of heat-related mortality, particularly among the elderly, the very young, and those without access to air-conditioning—whose operation, paradoxically, intensifies the UHI by expelling waste heat into the urban atmosphere. Mitigation strategies fall into two broad categories: surface albedo modification and urban greening. White or reflective roofs and pavements increase the proportion of incoming solar radiation that is reflected rather than absorbed, directly reducing the surface energy budget. Urban greening—street trees, green roofs, constructed wetlands—restores the evapotranspiration pathway and additionally provides shade, reducing direct solar exposure at street level. Meta-analytic reviews suggest that urban trees can reduce local air temperatures by 0.5–2°C under canopy, with greater effects in arid than in humid climates, where the vapour-pressure deficit driving evaporation is larger. The equity dimensions of UHI are underappreciated. Studies across US, European, and Asian cities consistently show that low-income and minority neighbourhoods experience higher UHI intensities, attributable to lower canopy cover, higher building densities, and greater proximity to heat-generating land uses. The historical legacy of \"redlining\"—the systematic denial of mortgage finance to minority neighbourhoods in the mid-twentieth century United States—has been directly linked to present-day tree-cover deficits, since investment in street trees tracked home values, which redlining suppressed. Addressing UHI therefore requires not merely technical interventions but an explicit commitment to spatial equity in the allocation of urban greening investment. Emerging research on \"cool corridors\"—continuous chains of vegetated and permeable surfaces linking parks and water bodies—suggests that the benefits of urban greening are non-linear: connected green networks generate greater cooling per unit area than isolated patches, because they allow cooled air to advect into surrounding streets. This spatial-planning insight has practical implications for priority-setting: investment in greening should be structured to complete connectivity gaps rather than add isolated trees in already-canopied neighbourhoods.",
+    "question": "The passage draws a causal chain linking redlining to present-day UHI disparities. Which of the following is a necessary intermediate link in that chain?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Redlining caused lower home values → lower investment in street trees → lower canopy cover → higher UHI intensity."
+      },
+      {
+        "label": "B",
+        "text": "Redlining caused higher crime rates → lower property investment → lower canopy cover → higher UHI intensity."
+      },
+      {
+        "label": "C",
+        "text": "Redlining caused higher building densities → reduced evapotranspiration → higher UHI intensity."
+      },
+      {
+        "label": "D",
+        "text": "Redlining caused lower municipal tax revenue → lower public spending on parks → higher UHI intensity."
+      }
+    ],
+    "correct_answer": "A",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "11",
+    "passage_id": 2,
+    "section": "VARC",
+    "module": "Reading Comprehension",
+    "paragraph": "Urban heat islands (UHIs) are a well-documented consequence of large-scale land-cover transformation. As cities replace vegetated surfaces with impervious ones—asphalt, concrete, glass—they disrupt the local energy balance in ways that elevate surface and near-surface air temperatures by 1–4°C relative to surrounding rural areas. The mechanism is threefold: dark surfaces absorb more solar radiation; the absence of vegetation eliminates the latent-heat pathway through evapotranspiration; and the urban canyon geometry traps outgoing longwave radiation. The result is not merely thermal discomfort but a measurable excess of heat-related mortality, particularly among the elderly, the very young, and those without access to air-conditioning—whose operation, paradoxically, intensifies the UHI by expelling waste heat into the urban atmosphere. Mitigation strategies fall into two broad categories: surface albedo modification and urban greening. White or reflective roofs and pavements increase the proportion of incoming solar radiation that is reflected rather than absorbed, directly reducing the surface energy budget. Urban greening—street trees, green roofs, constructed wetlands—restores the evapotranspiration pathway and additionally provides shade, reducing direct solar exposure at street level. Meta-analytic reviews suggest that urban trees can reduce local air temperatures by 0.5–2°C under canopy, with greater effects in arid than in humid climates, where the vapour-pressure deficit driving evaporation is larger. The equity dimensions of UHI are underappreciated. Studies across US, European, and Asian cities consistently show that low-income and minority neighbourhoods experience higher UHI intensities, attributable to lower canopy cover, higher building densities, and greater proximity to heat-generating land uses. The historical legacy of \"redlining\"—the systematic denial of mortgage finance to minority neighbourhoods in the mid-twentieth century United States—has been directly linked to present-day tree-cover deficits, since investment in street trees tracked home values, which redlining suppressed. Addressing UHI therefore requires not merely technical interventions but an explicit commitment to spatial equity in the allocation of urban greening investment. Emerging research on \"cool corridors\"—continuous chains of vegetated and permeable surfaces linking parks and water bodies—suggests that the benefits of urban greening are non-linear: connected green networks generate greater cooling per unit area than isolated patches, because they allow cooled air to advect into surrounding streets. This spatial-planning insight has practical implications for priority-setting: investment in greening should be structured to complete connectivity gaps rather than add isolated trees in already-canopied neighbourhoods.",
+    "question": "The concept of \"cool corridors\" supports which of the following planning principles?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Urban greening budgets should be distributed proportionally to neighbourhood population size."
+      },
+      {
+        "label": "B",
+        "text": "Green infrastructure investment should prioritise connectivity to maximise cooling per unit area."
+      },
+      {
+        "label": "C",
+        "text": "Isolated trees in dense urban centres are more cost-effective than large parks at city peripheries."
+      },
+      {
+        "label": "D",
+        "text": "The benefits of urban greening are subject to diminishing returns, making large parks more efficient than distributed trees."
+      }
+    ],
+    "correct_answer": "B",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "12",
+    "passage_id": null,
+    "section": "VARC",
+    "module": "Para-Summary",
+    "paragraph": null,
+    "question": "Paragraph: \"The invention of the printing press did not immediately democratise knowledge. For the first century after Gutenberg, the press was predominantly used to reproduce Latin religious texts — a language accessible only to the clergy — and to spread Catholic devotional material. The Reformation, when it came, was as much a consequence of humanist scholarly networks and vernacular translation movements as of the technology itself. Printing accelerated the spread of ideas but did not determine their direction.\"",
+    "options": [
+      {
+        "label": "A",
+        "text": "The printing press was a revolutionary technology that directly caused the Protestant Reformation."
+      },
+      {
+        "label": "B",
+        "text": "The printing press democratised knowledge by making Latin texts available to ordinary readers."
+      },
+      {
+        "label": "C",
+        "text": "Technological determinism overstates the press's role; its impact depended on prior intellectual and social conditions."
+      },
+      {
+        "label": "D",
+        "text": "The clergy deliberately restricted the printing press to prevent the democratisation of knowledge."
+      }
+    ],
+    "correct_answer": "C",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "13",
+    "passage_id": null,
+    "section": "VARC",
+    "module": "Para-Summary",
+    "paragraph": null,
+    "question": "Paragraph: \"Modern portfolio theory holds that diversification reduces unsystematic risk — the risk specific to individual assets — but leaves systematic risk, or market risk, intact. An investor holding a perfectly diversified portfolio is still exposed to recessions, interest-rate shocks, and geopolitical events that move the entire market. The implication is that investors cannot be compensated for taking unsystematic risk because it can be eliminated for free through diversification; the risk premium accrues only to systematic risk, captured by the beta coefficient in the Capital Asset Pricing Model.\"",
+    "options": [
+      {
+        "label": "A",
+        "text": "Diversification eliminates all investment risk, making the portfolio immune to market-wide shocks."
+      },
+      {
+        "label": "B",
+        "text": "Only systematic risk, which cannot be diversified away, commands a return premium; unsystematic risk is unrewarded."
+      },
+      {
+        "label": "C",
+        "text": "The Capital Asset Pricing Model is the only reliable framework for estimating the return premium on any asset."
+      },
+      {
+        "label": "D",
+        "text": "Investors should hold undiversified portfolios to earn higher returns from unsystematic risk."
+      }
+    ],
+    "correct_answer": "B",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "14",
+    "passage_id": null,
+    "section": "VARC",
+    "module": "Odd Sentence Out",
+    "paragraph": null,
+    "question": "Identify the sentence that does NOT belong.",
+    "options": [
+      {
+        "label": "A",
+        "text": "Mangrove forests store carbon at rates three to five times higher than tropical rainforests per unit area."
+      },
+      {
+        "label": "B",
+        "text": "Their root systems protect coastlines by dissipating wave energy and stabilising sediment."
+      },
+      {
+        "label": "C",
+        "text": "Coral reefs support approximately 25% of all marine species despite covering less than 1% of the ocean floor."
+      },
+      {
+        "label": "D",
+        "text": "Mangroves serve as nurseries for juvenile fish, supporting both local food security and commercial fisheries."
+      }
+    ],
+    "correct_answer": "C",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "15",
+    "passage_id": null,
+    "section": "VARC",
+    "module": "Odd Sentence Out",
+    "paragraph": null,
+    "question": "Identify the sentence about a different ecosystem.",
+    "options": [
+      {
+        "label": "A",
+        "text": "The Delphi method aggregates expert opinions iteratively to converge on consensus forecasts."
+      },
+      {
+        "label": "B",
+        "text": "Prediction markets aggregate dispersed private information through price signals, often outperforming expert panels."
+      },
+      {
+        "label": "C",
+        "text": "Superforecasting research shows that carefully trained generalists with broad knowledge outperform domain specialists."
+      },
+      {
+        "label": "D",
+        "text": "Monte Carlo simulation generates probabilistic outcomes by sampling from input distributions repeatedly."
+      }
+    ],
+    "correct_answer": "A",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "16",
+    "passage_id": null,
+    "section": "VARC",
+    "module": "Critical Reasoning",
+    "paragraph": null,
+    "question": "Argument: \"Every country that adopted a universal basic income (UBI) pilot saw an increase in entrepreneurial activity among recipients. Therefore, a national UBI programme will increase entrepreneurship across the economy.\" Which of the following identifies the most serious logical flaw?",
+    "options": [
+      {
+        "label": "A",
+        "text": "The conclusion is based on correlation rather than causation."
+      },
+      {
+        "label": "B",
+        "text": "Pilot programmes are self-selected; recipients who volunteer may be more entrepreneurially inclined than the general population."
+      },
+      {
+        "label": "C",
+        "text": "The definition of \"entrepreneurial activity\" varies across different pilot studies."
+      },
+      {
+        "label": "D",
+        "text": "The argument ignores the fiscal cost of funding a national UBI, which may crowd out other productivity-enhancing public investment."
+      }
+    ],
+    "correct_answer": "B",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "17",
+    "passage_id": null,
+    "section": "VARC",
+    "module": "Critical Reasoning",
+    "paragraph": null,
+    "question": "If the statement \"All effective managers delegate efficiently\" is true, which conclusion is definitely valid?",
+    "options": [
+      {
+        "label": "A",
+        "text": "All efficient delegators are effective managers."
+      },
+      {
+        "label": "B",
+        "text": "Some effective managers do not delegate efficiently."
+      },
+      {
+        "label": "C",
+        "text": "Anyone who does not delegate efficiently is not an effective manager."
+      },
+      {
+        "label": "D",
+        "text": "Efficient delegation is sufficient but not necessary for effective management."
+      }
+    ],
+    "correct_answer": "C",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "18",
+    "passage_id": null,
+    "section": "VARC",
+    "module": "Critical Reasoning",
+    "paragraph": null,
+    "question": "A pharma company claims: \"In our clinical trial, patients taking Drug X showed a 40% improvement in symptoms compared to baseline.\" Which additional piece of information would be MOST useful in evaluating this claim?",
+    "options": [
+      {
+        "label": "A",
+        "text": "The number of patients enrolled in the trial."
+      },
+      {
+        "label": "B",
+        "text": "The percentage improvement in a placebo control group over the same period."
+      },
+      {
+        "label": "C",
+        "text": "The chemical composition of Drug X relative to existing drugs."
+      },
+      {
+        "label": "D",
+        "text": "The duration of the trial and the frequency of symptom measurement."
+      }
+    ],
+    "correct_answer": "B",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "19",
+    "passage_id": null,
+    "section": "VARC",
+    "module": "Fill in the Blank",
+    "paragraph": null,
+    "question": "Choose the word that best fills the blank: \"The committee's report was deliberately ______, citing broad principles without committing to specific policy recommendations, a strategy that satisfied no stakeholder group.\"",
+    "options": [
+      {
+        "label": "A",
+        "text": "perspicuous"
+      },
+      {
+        "label": "B",
+        "text": "tendentious"
+      },
+      {
+        "label": "C",
+        "text": "anodyne"
+      },
+      {
+        "label": "D",
+        "text": "lapidary"
+      }
+    ],
+    "correct_answer": "C",
+    "question_type": "TITA",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "20",
+    "passage_id": null,
+    "section": "VARC",
+    "module": "Fill in the Blank",
+    "paragraph": null,
+    "question": "The word \"tendentious\" most nearly means:",
+    "options": [
+      {
+        "label": "A",
+        "text": "balanced and impartial in presenting evidence"
+      },
+      {
+        "label": "B",
+        "text": "promoting a particular cause or point of view"
+      },
+      {
+        "label": "C",
+        "text": "logically rigorous and internally consistent"
+      },
+      {
+        "label": "D",
+        "text": "excessively wordy and redundant"
+      }
+    ],
+    "correct_answer": "B",
+    "question_type": "TITA",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "21",
+    "passage_id": null,
+    "section": "VARC",
+    "module": "Fill in the Blank",
+    "paragraph": null,
+    "question": "Choose the grammatically correct sentence:",
+    "options": [
+      {
+        "label": "A",
+        "text": "The phenomena observed in the experiment was unprecedented."
+      },
+      {
+        "label": "B",
+        "text": "Neither of the two candidates have submitted their application."
+      },
+      {
+        "label": "C",
+        "text": "The criteria for selection were clearly specified in the tender document."
+      },
+      {
+        "label": "D",
+        "text": "Between you and I, the project is unlikely to meet its deadline."
+      }
+    ],
+    "correct_answer": "C",
+    "question_type": "TITA",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "22",
+    "passage_id": null,
+    "section": "VARC",
+    "module": "TITA",
+    "paragraph": null,
+    "question": "A paragraph has five sentences labelled P, Q, R, S, T. The opening sentence is: \"Central to Keynes's General Theory is the concept of effective demand.\" The closing sentence is: \"This insight reframed macroeconomics around aggregate expenditure rather than supply.\" P: Output and employment are determined by the level of aggregate demand in the economy. Q: Entrepreneurs produce up to the point where expected proceeds equal the cost of hiring. R: If aggregate demand falls short of productive capacity, unemployment is the equilibrium outcome. S: Demand, in Keynes's framework, is itself a function of income—creating the possibility of self-reinforcing downturns. Arrange P, Q, R, S between the given opening and closing sentences. Which sentence is third in the complete paragraph?",
+    "options": [],
+    "correct_answer": "2",
+    "question_type": "TITA",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "23",
+    "passage_id": null,
+    "section": "VARC",
+    "module": "TITA",
+    "paragraph": null,
+    "question": "In a debate competition, 8 teams participate. Each team debates every other team exactly once. The total number of debates held is ______.",
+    "options": [],
+    "correct_answer": "28",
+    "question_type": "TITA",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "24",
+    "passage_id": null,
+    "section": "VARC",
+    "module": "TITA",
+    "paragraph": null,
+    "question": "A writer produces exactly 3 articles per week for the first 4 weeks, then 5 articles per week for the next 6 weeks. What is the average number of articles per week over the entire 10-week period?",
+    "options": [],
+    "correct_answer": "4.2",
+    "question_type": "TITA",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "25",
+    "passage_id": 3,
+    "section": "DILR",
+    "module": "Data Interpretation",
+    "paragraph": "The line chart shows enrolment (in Lakh students) across five streams from 2018 to 2023. Study carefully and answer Q25–Q29.",
+    "question": "Which stream had the highest enrolment in 2023?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Engineering"
+      },
+      {
+        "label": "B",
+        "text": "Medical"
+      },
+      {
+        "label": "C",
+        "text": "Commerce"
+      },
+      {
+        "label": "D",
+        "text": "Arts & Humanities"
+      }
+    ],
+    "correct_answer": "B",
+    "question_type": "MCQ_single",
+    "is_diagram_based": true
+  },
+  {
+    "question_number": "26",
+    "passage_id": 3,
+    "section": "DILR",
+    "module": "Data Interpretation",
+    "paragraph": "The line chart shows enrolment (in Lakh students) across five streams from 2018 to 2023. Study carefully and answer Q25–Q29.",
+    "question": "Between 2018 and 2023, which stream showed the largest absolute increase in enrolment?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Medical"
+      },
+      {
+        "label": "B",
+        "text": "Commerce"
+      },
+      {
+        "label": "C",
+        "text": "Pure Science"
+      },
+      {
+        "label": "D",
+        "text": "Arts & Humanities"
+      }
+    ],
+    "correct_answer": "C",
+    "question_type": "MCQ_single",
+    "is_diagram_based": true
+  },
+  {
+    "question_number": "27",
+    "passage_id": 3,
+    "section": "DILR",
+    "module": "Data Interpretation",
+    "paragraph": "The line chart shows enrolment (in Lakh students) across five streams from 2018 to 2023. Study carefully and answer Q25–Q29.",
+    "question": "In 2021, what was the combined enrolment of Medical and Pure Science streams (Lakh students)?",
+    "options": [
+      {
+        "label": "A",
+        "text": "3.7"
+      },
+      {
+        "label": "B",
+        "text": "3.9"
+      },
+      {
+        "label": "C",
+        "text": "4.1"
+      },
+      {
+        "label": "D",
+        "text": "3.5"
+      }
+    ],
+    "correct_answer": "B",
+    "question_type": "MCQ_single",
+    "is_diagram_based": true
+  },
+  {
+    "question_number": "28",
+    "passage_id": 3,
+    "section": "DILR",
+    "module": "Data Interpretation",
+    "paragraph": "The line chart shows enrolment (in Lakh students) across five streams from 2018 to 2023. Study carefully and answer Q25–Q29.",
+    "question": "If Engineering enrolment continues to decline at the same absolute rate per year as it did from 2022 to 2023, in which year will it fall below 3.0 Lakh?",
+    "options": [
+      {
+        "label": "A",
+        "text": "2024"
+      },
+      {
+        "label": "B",
+        "text": "2025"
+      },
+      {
+        "label": "C",
+        "text": "2026"
+      },
+      {
+        "label": "D",
+        "text": "2027"
+      }
+    ],
+    "correct_answer": "C",
+    "question_type": "MCQ_single",
+    "is_diagram_based": true
+  },
+  {
+    "question_number": "29",
+    "passage_id": 3,
+    "section": "DILR",
+    "module": "Data Interpretation",
+    "paragraph": "The line chart shows enrolment (in Lakh students) across five streams from 2018 to 2023. Study carefully and answer Q25–Q29.",
+    "question": "The ratio of Commerce enrolment to Arts & Humanities enrolment was closest to 2:1 in which year?",
+    "options": [
+      {
+        "label": "A",
+        "text": "2020"
+      },
+      {
+        "label": "B",
+        "text": "2021"
+      },
+      {
+        "label": "C",
+        "text": "2022"
+      },
+      {
+        "label": "D",
+        "text": "2023"
+      }
+    ],
+    "correct_answer": "D",
+    "question_type": "MCQ_single",
+    "is_diagram_based": true
+  },
+  {
+    "question_number": "30",
+    "passage_id": 4,
+    "section": "DILR",
+    "module": "Data Interpretation",
+    "paragraph": "The grouped bar chart shows the operating margin (%) of 6 companies in FY 2022 and FY 2023.",
+    "question": "Which company showed the highest absolute increase in operating margin from FY 2022 to FY 2023?",
+    "options": [
+      {
+        "label": "A",
+        "text": "AlphaBank"
+      },
+      {
+        "label": "B",
+        "text": "BetaMart"
+      },
+      {
+        "label": "C",
+        "text": "GammaTech"
+      },
+      {
+        "label": "D",
+        "text": "EpsilonLog"
+      }
+    ],
+    "correct_answer": "B",
+    "question_type": "MCQ_single",
+    "is_diagram_based": true
+  },
+  {
+    "question_number": "31",
+    "passage_id": 4,
+    "section": "DILR",
+    "module": "Data Interpretation",
+    "paragraph": "The grouped bar chart shows the operating margin (%) of 6 companies in FY 2022 and FY 2023.",
+    "question": "How many companies had an operating margin above 20% in FY 2023?",
+    "options": [
+      {
+        "label": "A",
+        "text": "1"
+      },
+      {
+        "label": "B",
+        "text": "2"
+      },
+      {
+        "label": "C",
+        "text": "3"
+      },
+      {
+        "label": "D",
+        "text": "4"
+      }
+    ],
+    "correct_answer": "C",
+    "question_type": "MCQ_single",
+    "is_diagram_based": true
+  },
+  {
+    "question_number": "32",
+    "passage_id": 4,
+    "section": "DILR",
+    "module": "Data Interpretation",
+    "paragraph": "The grouped bar chart shows the operating margin (%) of 6 companies in FY 2022 and FY 2023.",
+    "question": "The average operating margin across all six companies in FY 2022 is approximately:",
+    "options": [
+      {
+        "label": "A",
+        "text": "16.5%"
+      },
+      {
+        "label": "B",
+        "text": "17.1%"
+      },
+      {
+        "label": "C",
+        "text": "17.7%"
+      },
+      {
+        "label": "D",
+        "text": "18.3%"
+      }
+    ],
+    "correct_answer": "D",
+    "question_type": "MCQ_single",
+    "is_diagram_based": true
+  },
+  {
+    "question_number": "33",
+    "passage_id": 4,
+    "section": "DILR",
+    "module": "Data Interpretation",
+    "paragraph": "The grouped bar chart shows the operating margin (%) of 6 companies in FY 2022 and FY 2023.",
+    "question": "If AlphaBank's revenue in FY 2023 was I8,200 Crore, what was its approximate operating profit (I Crore)?",
+    "options": [
+      {
+        "label": "A",
+        "text": "1,280"
+      },
+      {
+        "label": "B",
+        "text": "1,388"
+      },
+      {
+        "label": "C",
+        "text": "1,445"
+      },
+      {
+        "label": "D",
+        "text": "1,520"
+      }
+    ],
+    "correct_answer": "C",
+    "question_type": "MCQ_single",
+    "is_diagram_based": true
+  },
+  {
+    "question_number": "34",
+    "passage_id": 4,
+    "section": "DILR",
+    "module": "Data Interpretation",
+    "paragraph": "The grouped bar chart shows the operating margin (%) of 6 companies in FY 2022 and FY 2023.",
+    "question": "DeltaPharm's operating margin declined from FY 2022 to FY 2023. If its revenue remained constant at I5,000 Crore, by approximately how much did its operating profit fall (I Crore)?",
+    "options": [
+      {
+        "label": "A",
+        "text": "65"
+      },
+      {
+        "label": "B",
+        "text": "75"
+      },
+      {
+        "label": "C",
+        "text": "85"
+      },
+      {
+        "label": "D",
+        "text": "95"
+      }
+    ],
+    "correct_answer": "B",
+    "question_type": "MCQ_single",
+    "is_diagram_based": true
+  },
+  {
+    "question_number": "35",
+    "passage_id": 5,
+    "section": "DILR",
+    "module": "Data Interpretation",
+    "paragraph": "Donut charts show portfolio allocation (%) in 2020 and 2024. Total portfolio value: I50 Lakh (2020) and I80 Lakh (2024).",
+    "question": "What is the absolute increase in the Crypto allocation (I Lakh) from 2020 to 2024?",
+    "options": [
+      {
+        "label": "A",
+        "text": "7.6"
+      },
+      {
+        "label": "B",
+        "text": "8.6"
+      },
+      {
+        "label": "C",
+        "text": "9.6"
+      },
+      {
+        "label": "D",
+        "text": "10.6"
+      }
+    ],
+    "correct_answer": "C",
+    "question_type": "MCQ_single",
+    "is_diagram_based": true
+  },
+  {
+    "question_number": "36",
+    "passage_id": 5,
+    "section": "DILR",
+    "module": "Data Interpretation",
+    "paragraph": "Donut charts show portfolio allocation (%) in 2020 and 2024. Total portfolio value: I50 Lakh (2020) and I80 Lakh (2024).",
+    "question": "The Debt allocation decreased by __ percentage points from 2020 to 2024. What was the absolute change in Debt value (I Lakh)?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Decreased by I2.4 Lakh"
+      },
+      {
+        "label": "B",
+        "text": "Increased by I2.0 Lakh"
+      },
+      {
+        "label": "C",
+        "text": "Decreased by I0.4 Lakh"
+      },
+      {
+        "label": "D",
+        "text": "Decreased by I1.4 Lakh"
+      }
+    ],
+    "correct_answer": "A",
+    "question_type": "MCQ_single",
+    "is_diagram_based": true
+  },
+  {
+    "question_number": "37",
+    "passage_id": 5,
+    "section": "DILR",
+    "module": "Data Interpretation",
+    "paragraph": "Donut charts show portfolio allocation (%) in 2020 and 2024. Total portfolio value: I50 Lakh (2020) and I80 Lakh (2024).",
+    "question": "Gold and Real Estate together accounted for what percentage of the 2024 portfolio?",
+    "options": [
+      {
+        "label": "A",
+        "text": "16%"
+      },
+      {
+        "label": "B",
+        "text": "18%"
+      },
+      {
+        "label": "C",
+        "text": "20%"
+      },
+      {
+        "label": "D",
+        "text": "22%"
+      }
+    ],
+    "correct_answer": "B",
+    "question_type": "MCQ_single",
+    "is_diagram_based": true
+  },
+  {
+    "question_number": "38",
+    "passage_id": 5,
+    "section": "DILR",
+    "module": "Data Interpretation",
+    "paragraph": "Donut charts show portfolio allocation (%) in 2020 and 2024. Total portfolio value: I50 Lakh (2020) and I80 Lakh (2024).",
+    "question": "The ratio of Equity value in 2024 to Equity value in 2020 is approximately:",
+    "options": [
+      {
+        "label": "A",
+        "text": "2.4 : 1"
+      },
+      {
+        "label": "B",
+        "text": "2.8 : 1"
+      },
+      {
+        "label": "C",
+        "text": "1.96 : 1"
+      },
+      {
+        "label": "D",
+        "text": "2.0 : 1"
+      }
+    ],
+    "correct_answer": "D",
+    "question_type": "MCQ_single",
+    "is_diagram_based": true
+  },
+  {
+    "question_number": "39",
+    "passage_id": 6,
+    "section": "DILR",
+    "module": "Logical Reasoning",
+    "paragraph": "Directions: Eight players — Amar, Bina, Chetan, Deepa, Elan, Farida, Gopal, Hema — are seeded 1 through 8 in a chess tournament (seed 1 = highest). The following constraints apply: C1. Amar's seed is higher (numerically smaller) than Bina's seed. C2. Chetan is seeded 3rd or 5th. C3. Deepa is seeded exactly two places below Elan (e.g., if Elan = 2, Deepa = 4). C4. Farida is seeded in an even position. C5. Gopal is seeded 1st or 2nd. C6. Hema is seeded higher (numerically smaller) than Farida. C7. Bina is not seeded 4th. C8. Elan is seeded in an odd position.",
+    "question": "If Gopal is seeded 1st, which of the following is a possible seeding for Elan?",
+    "options": [
+      {
+        "label": "A",
+        "text": "2nd"
+      },
+      {
+        "label": "B",
+        "text": "3rd"
+      },
+      {
+        "label": "C",
+        "text": "4th"
+      },
+      {
+        "label": "D",
+        "text": "6th"
+      }
+    ],
+    "correct_answer": "A",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "40",
+    "passage_id": 6,
+    "section": "DILR",
+    "module": "Logical Reasoning",
+    "paragraph": "Directions: Eight players — Amar, Bina, Chetan, Deepa, Elan, Farida, Gopal, Hema — are seeded 1 through 8 in a chess tournament (seed 1 = highest). The following constraints apply: C1. Amar's seed is higher (numerically smaller) than Bina's seed. C2. Chetan is seeded 3rd or 5th. C3. Deepa is seeded exactly two places below Elan (e.g., if Elan = 2, Deepa = 4). C4. Farida is seeded in an even position. C5. Gopal is seeded 1st or 2nd. C6. Hema is seeded higher (numerically smaller) than Farida. C7. Bina is not seeded 4th. C8. Elan is seeded in an odd position.",
+    "question": "If Elan is seeded 5th and Deepa is seeded 7th, which of the following MUST be true?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Chetan is seeded 3rd."
+      },
+      {
+        "label": "B",
+        "text": "Farida is seeded 6th."
+      },
+      {
+        "label": "C",
+        "text": "Bina is seeded 8th."
+      },
+      {
+        "label": "D",
+        "text": "Amar is seeded 2nd."
+      }
+    ],
+    "correct_answer": "C",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "41",
+    "passage_id": null,
+    "section": "DILR",
+    "module": "Logical Reasoning",
+    "paragraph": null,
+    "question": "How many distinct seed positions can Elan occupy, given all constraints?",
+    "options": [],
+    "correct_answer": "3",
+    "question_type": "TITA",
+    "is_diagram_based": true
+  },
+  {
+    "question_number": "42",
+    "passage_id": null,
+    "section": "DILR",
+    "module": "Logical Reasoning",
+    "paragraph": null,
+    "question": "If Gopal is seeded 2nd and Chetan is seeded 3rd, what is the minimum possible seed number for Amar?",
+    "options": [],
+    "correct_answer": "1",
+    "question_type": "TITA",
+    "is_diagram_based": true
+  },
+  {
+    "question_number": "43",
+    "passage_id": null,
+    "section": "DILR",
+    "module": "Logical Reasoning",
+    "paragraph": null,
+    "question": "How many states shown in the chart have a literacy rate STRICTLY between the India Average and Kerala's rate?",
+    "options": [],
+    "correct_answer": "5",
+    "question_type": "TITA",
+    "is_diagram_based": true
+  },
+  {
+    "question_number": "44",
+    "passage_id": null,
+    "section": "DILR",
+    "module": "Logical Reasoning",
+    "paragraph": null,
+    "question": "NovaCorp's EBITDA (I Crore) in Q4 2023 was approximately ______. (EBITDA = Revenue × EBITDA Margin ÷ 100)",
+    "options": [],
+    "correct_answer": "1,200",
+    "question_type": "TITA",
+    "is_diagram_based": true
+  },
+  {
+    "question_number": "45",
+    "passage_id": null,
+    "section": "QA",
+    "module": "Arithmetic",
+    "paragraph": null,
+    "question": "A mixture of milk and water is in the ratio 7:3. If 10 litres of water is added, the ratio becomes 7:4. What is the original quantity of milk (litres)?",
+    "options": [
+      {
+        "label": "A",
+        "text": "60"
+      },
+      {
+        "label": "B",
+        "text": "63"
+      },
+      {
+        "label": "C",
+        "text": "70"
+      },
+      {
+        "label": "D",
+        "text": "77"
+      }
+    ],
+    "correct_answer": "C",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "46",
+    "passage_id": null,
+    "section": "QA",
+    "module": "Arithmetic",
+    "paragraph": null,
+    "question": "The price of a commodity increases by 25%. By what percentage must consumption be reduced to keep expenditure unchanged?",
+    "options": [
+      {
+        "label": "A",
+        "text": "20%"
+      },
+      {
+        "label": "B",
+        "text": "25%"
+      },
+      {
+        "label": "C",
+        "text": "15%"
+      },
+      {
+        "label": "D",
+        "text": "22.5%"
+      }
+    ],
+    "correct_answer": "A",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "47",
+    "passage_id": null,
+    "section": "QA",
+    "module": "Arithmetic",
+    "paragraph": null,
+    "question": "A man rows upstream at 6 km/h and downstream at 10 km/h. What is the speed of the current (km/h)?",
+    "options": [
+      {
+        "label": "A",
+        "text": "2"
+      },
+      {
+        "label": "B",
+        "text": "3"
+      },
+      {
+        "label": "C",
+        "text": "4"
+      },
+      {
+        "label": "D",
+        "text": "5"
+      }
+    ],
+    "correct_answer": "B",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "48",
+    "passage_id": null,
+    "section": "QA",
+    "module": "Arithmetic",
+    "paragraph": null,
+    "question": "Two partners A and B invest I36,000 and I45,000 respectively. A is a working partner and receives 20% of the annual profit as salary before the remainder is divided in the ratio of investment. If total annual profit = I1,62,000, how much does A receive in total (I)?",
+    "options": [
+      {
+        "label": "A",
+        "text": "86,400"
+      },
+      {
+        "label": "B",
+        "text": "90,000"
+      },
+      {
+        "label": "C",
+        "text": "91,200"
+      },
+      {
+        "label": "D",
+        "text": "96,000"
+      }
+    ],
+    "correct_answer": "C",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "49",
+    "passage_id": null,
+    "section": "QA",
+    "module": "Arithmetic",
+    "paragraph": null,
+    "question": "The HCF of two numbers is 12 and their LCM is 1,008. If one of the numbers is 84, the other is:",
+    "options": [
+      {
+        "label": "A",
+        "text": "120"
+      },
+      {
+        "label": "B",
+        "text": "132"
+      },
+      {
+        "label": "C",
+        "text": "144"
+      },
+      {
+        "label": "D",
+        "text": "168"
+      }
+    ],
+    "correct_answer": "B",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "50",
+    "passage_id": null,
+    "section": "QA",
+    "module": "Arithmetic",
+    "paragraph": null,
+    "question": "A sum triples in 16 years at simple interest. In how many years will it become 5 times itself at the same rate?",
+    "options": [
+      {
+        "label": "A",
+        "text": "24"
+      },
+      {
+        "label": "B",
+        "text": "28"
+      },
+      {
+        "label": "C",
+        "text": "32"
+      },
+      {
+        "label": "D",
+        "text": "36"
+      }
+    ],
+    "correct_answer": "C",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "51",
+    "passage_id": null,
+    "section": "QA",
+    "module": "Algebra",
+    "paragraph": null,
+    "question": "The product of two consecutive odd integers is 783. What is the larger integer?",
+    "options": [
+      {
+        "label": "A",
+        "text": "27"
+      },
+      {
+        "label": "B",
+        "text": "29"
+      },
+      {
+        "label": "C",
+        "text": "31"
+      },
+      {
+        "label": "D",
+        "text": "33"
+      }
+    ],
+    "correct_answer": "C",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "52",
+    "passage_id": null,
+    "section": "QA",
+    "module": "Algebra",
+    "paragraph": null,
+    "question": "In a geometric progression, the 3rd term is 18 and the 6th term is 486. What is the first term?",
+    "options": [
+      {
+        "label": "A",
+        "text": "2"
+      },
+      {
+        "label": "B",
+        "text": "3"
+      },
+      {
+        "label": "C",
+        "text": "4"
+      },
+      {
+        "label": "D",
+        "text": "6"
+      }
+    ],
+    "correct_answer": "B",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "53",
+    "passage_id": null,
+    "section": "QA",
+    "module": "Algebra",
+    "paragraph": null,
+    "question": "If f(x) = x2 − 4x + 3 and g(x) = x − 1, for how many integer values of x in [0, 5] is f(x) > g(x)?",
+    "options": [
+      {
+        "label": "A",
+        "text": "2"
+      },
+      {
+        "label": "B",
+        "text": "3"
+      },
+      {
+        "label": "C",
+        "text": "4"
+      },
+      {
+        "label": "D",
+        "text": "5"
+      }
+    ],
+    "correct_answer": "B",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "54",
+    "passage_id": null,
+    "section": "QA",
+    "module": "Algebra",
+    "paragraph": null,
+    "question": "The sum of an infinite geometric series is 24 and the sum of the first two terms is 16. What is the first term?",
+    "options": [
+      {
+        "label": "A",
+        "text": "8"
+      },
+      {
+        "label": "B",
+        "text": "12"
+      },
+      {
+        "label": "C",
+        "text": "16"
+      },
+      {
+        "label": "D",
+        "text": "20"
+      }
+    ],
+    "correct_answer": "B",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "55",
+    "passage_id": null,
+    "section": "QA",
+    "module": "Algebra",
+    "paragraph": null,
+    "question": "How many real roots does the equation x4 − 5x2 + 4 = 0 have?",
+    "options": [
+      {
+        "label": "A",
+        "text": "0"
+      },
+      {
+        "label": "B",
+        "text": "2"
+      },
+      {
+        "label": "C",
+        "text": "4"
+      },
+      {
+        "label": "D",
+        "text": "Infinite"
+      }
+    ],
+    "correct_answer": "B",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "56",
+    "passage_id": null,
+    "section": "QA",
+    "module": "Geometry",
+    "paragraph": null,
+    "question": "A circle passes through the three vertices of a right-angled triangle whose legs are 6 cm and 8 cm. What is the radius of the circumscribed circle (cm)?",
+    "options": [
+      {
+        "label": "A",
+        "text": "4"
+      },
+      {
+        "label": "B",
+        "text": "5"
+      },
+      {
+        "label": "C",
+        "text": "6"
+      },
+      {
+        "label": "D",
+        "text": "10"
+      }
+    ],
+    "correct_answer": "D",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "57",
+    "passage_id": null,
+    "section": "QA",
+    "module": "Geometry",
+    "paragraph": null,
+    "question": "Two tangents from an external point P touch a circle of radius 5 cm at A and B. If PA = 12 cm, what is the distance PO where O is the centre (cm)?",
+    "options": [
+      {
+        "label": "A",
+        "text": "11"
+      },
+      {
+        "label": "B",
+        "text": "12"
+      },
+      {
+        "label": "C",
+        "text": "13"
+      },
+      {
+        "label": "D",
+        "text": "14"
+      }
+    ],
+    "correct_answer": "C",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "58",
+    "passage_id": null,
+    "section": "QA",
+    "module": "Geometry",
+    "paragraph": null,
+    "question": "The line 3x + 4y = 24 intersects the x-axis at A and the y-axis at B. What is the area of triangle OAB, where O is the origin (cm²)?",
+    "options": [
+      {
+        "label": "A",
+        "text": "24"
+      },
+      {
+        "label": "B",
+        "text": "48"
+      },
+      {
+        "label": "C",
+        "text": "24"
+      },
+      {
+        "label": "D",
+        "text": "20"
+      }
+    ],
+    "correct_answer": "B",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "59",
+    "passage_id": null,
+    "section": "QA",
+    "module": "TITA",
+    "paragraph": null,
+    "question": "From the letters of the word EXAMINATION, how many distinct 4-letter arrangements can be formed (considering repeated letters)?",
+    "options": [],
+    "correct_answer": "210",
+    "question_type": "TITA",
+    "is_diagram_based": true
+  },
+  {
+    "question_number": "60",
+    "passage_id": null,
+    "section": "QA",
+    "module": "TITA",
+    "paragraph": null,
+    "question": "A committee of 4 is to be formed from 6 men and 5 women such that at least 2 women are included. In how many ways can this be done?",
+    "options": [],
+    "correct_answer": "150",
+    "question_type": "TITA",
+    "is_diagram_based": true
+  },
+  {
+    "question_number": "61",
+    "passage_id": null,
+    "section": "QA",
+    "module": "TITA",
+    "paragraph": null,
+    "question": "The interior angles of a convex polygon are in AP. The smallest angle is 120° and the common difference is 5°. How many sides does the polygon have?",
+    "options": [],
+    "correct_answer": "12",
+    "question_type": "TITA",
+    "is_diagram_based": true
+  },
+  {
+    "question_number": "62",
+    "passage_id": null,
+    "section": "QA",
+    "module": "TITA",
+    "paragraph": null,
+    "question": "A train 500 m long overtakes another train 300 m long travelling in the same direction at 45 km/h. The faster train takes 80 seconds to completely pass the slower one. What is the speed of the faster train (km/h)?",
+    "options": [],
+    "correct_answer": "54",
+    "question_type": "TITA",
+    "is_diagram_based": true
+  },
+  {
+    "question_number": "63",
+    "passage_id": null,
+    "section": "QA",
+    "module": "TITA",
+    "paragraph": null,
+    "question": "N = 25 × 33 × 52 × 7. How many factors of N are perfect squares?",
+    "options": [],
+    "correct_answer": "12",
+    "question_type": "TITA",
+    "is_diagram_based": true
+  },
+  {
+    "question_number": "64",
+    "passage_id": null,
+    "section": "QA",
+    "module": "TITA",
+    "paragraph": null,
+    "question": "If log10 2 = 0.3010 and log10 3 = 0.4771, what is the number of digits in 620?",
+    "options": [],
+    "correct_answer": "3",
+    "question_type": "TITA",
+    "is_diagram_based": true
+  },
+  {
+    "question_number": "65",
+    "passage_id": null,
+    "section": "QA",
+    "module": "TITA",
+    "paragraph": null,
+    "question": "A and B play a game where A wins with probability 2/3 in each round. What is the probability that A wins the best-of-3 series (first to win 2 rounds)? Express as p/q in lowest terms and enter (p + q).",
+    "options": [],
+    "correct_answer": "5",
+    "question_type": "TITA",
+    "is_diagram_based": true
+  },
+  {
+    "question_number": "66",
+    "passage_id": null,
+    "section": "QA",
+    "module": "TITA",
+    "paragraph": null,
+    "question": "A frustum is formed by cutting a cone of height 12 cm and base radius 6 cm with a plane parallel to the base at height 4 cm from the apex. What is the volume of the frustum (cm³)? Use π = 22/7.",
+    "options": [],
+    "correct_answer": "288",
+    "question_type": "TITA",
+    "is_diagram_based": true
+  }
+]

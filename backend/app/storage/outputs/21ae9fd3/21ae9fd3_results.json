@@ -1,0 +1,278 @@
+{
+  "file_id": "21ae9fd3",
+  "total_pages": 15,
+  "total_questions": 66,
+  "total_visuals": 5,
+  "pipeline": "docx",
+  "visuals": [
+    {
+      "asset_id": "21ae9fd3_page1_visual1",
+      "page_number": 1,
+      "asset_type": "pie_chart",
+      "image_path": "/outputs/21ae9fd3/21ae9fd3_page1_visual1.png",
+      "set_title": "Higher Education Enrolment",
+      "question_range": {
+        "start": 25,
+        "end": 29
+      },
+      "primary_question_number": "25",
+      "used_by_questions": [
+        "25",
+        "26",
+        "27",
+        "28",
+        "29"
+      ],
+      "instruction_text": "DI SET 1 — Higher Education Enrolment  (Q25–Q29)",
+      "mapping_reason": "Set-based mapping Q25–Q29",
+      "confidence": 0.95,
+      "metadata": {
+        "detected_type": "pie_chart",
+        "possible_subject": "DILR",
+        "possible_topic": "Data Interpretation",
+        "contains": [
+          "slices",
+          "labels",
+          "percentages"
+        ],
+        "labels_detected": [
+          "xy 3",
+          "Engineering",
+          "a ae",
+          "15",
+          "Pure Science",
+          "S35",
+          "tream",
+          "Lakh Students",
+          "B25 tial Tee a ae",
+          "wee----oe ae",
+          "Humanities",
+          "Arts",
+          "H- Medical",
+          "Commerce",
+          "Higher Education Enrolment by S",
+          "2018 2019 2020 2021 2022 2023",
+          "Year",
+          "0 ee me TT He",
+          "2018 to 2023"
+        ],
+        "text_inside_image": "Higher Education Enrolment by Stream (Lakh Students) - 2018 to 2023\n4.5 =@= Engineering\n=H- Medical\n4.0 =t= Commerce\n=@= Arts & Humanities\nS35 = Pure Science\nxy 3. —»\n3\n€ 3.0\no\n: _--\nB25 tial Tee a ae\n-—-—. a ae\n2.0 ee me TT He\nwee----oe ae\n-~>\n15\n2018 2019 2020 2021 2022 2023\nYear",
+        "question_dependency": "required_to_solve",
+        "complexity_level": "high",
+        "confidence": 0.8
+      }
+    },
+    {
+      "asset_id": "21ae9fd3_page1_visual2",
+      "page_number": 1,
+      "asset_type": "table",
+      "image_path": "/outputs/21ae9fd3/21ae9fd3_page1_visual2.png",
+      "set_title": "Operating Margin Comparison",
+      "question_range": {
+        "start": 30,
+        "end": 34
+      },
+      "primary_question_number": "30",
+      "used_by_questions": [
+        "30",
+        "31",
+        "32",
+        "33",
+        "34"
+      ],
+      "instruction_text": "DI SET 2 — Operating Margin Comparison  (Q30–Q34)",
+      "mapping_reason": "Set-based mapping Q30–Q34",
+      "confidence": 0.95,
+      "metadata": {
+        "detected_type": "table",
+        "possible_subject": "DILR",
+        "possible_topic": "Data Interpretation",
+        "contains": [
+          "rows",
+          "columns",
+          "cells"
+        ],
+        "labels_detected": [
+          "20",
+          "3 25 24",
+          "7 113",
+          "FY 2022 vs FY 2023",
+          "10 9",
+          "piphabank petaMart ca mmarech p",
+          "Operating Margin Comparison",
+          "2 11",
+          "gz 27",
+          "mmm FY 2022",
+          "31",
+          "eltaPharm EpsilonLod Zetanuto",
+          "2 9",
+          "30 29",
+          "15 13",
+          "40",
+          "2 a 16",
+          "35 mmm FY 2023"
+        ],
+        "text_inside_image": "Operating Margin Comparison: FY 2022 vs FY 2023 (%)\n40\nmmm FY 2022\n35 mmm FY 2023\n31.5\n\n30 29.8\ngz 27.3\nc\n3 25 24.1\n2\n=\n\n20 ;\n2 a 16.9\n15 13.6\n2 11.7 113\n° 10 9.2 9.4\n\n6.8\n5\n(0)\npiphabank petaMart ca mmarech peltaPharm EpsilonLod Zetanuto",
+        "question_dependency": "required_to_solve",
+        "complexity_level": "high",
+        "confidence": 0.95
+      }
+    },
+    {
+      "asset_id": "21ae9fd3_page1_visual3",
+      "page_number": 1,
+      "asset_type": "table",
+      "image_path": "/outputs/21ae9fd3/21ae9fd3_page1_visual3.png",
+      "set_title": "Investment Portfolio Allocation",
+      "question_range": {
+        "start": 35,
+        "end": 38
+      },
+      "primary_question_number": "35",
+      "used_by_questions": [
+        "35",
+        "36",
+        "37",
+        "38"
+      ],
+      "instruction_text": "DI SET 3 — Investment Portfolio Allocation  (Q35–Q38)",
+      "mapping_reason": "Set-based mapping Q35–Q38",
+      "confidence": 0.95,
+      "metadata": {
+        "detected_type": "table",
+        "possible_subject": "DILR",
+        "possible_topic": "Data Interpretation",
+        "contains": [
+          "rows",
+          "columns",
+          "cells"
+        ],
+        "labels_detected": [
+          "Gold",
+          "Crypto Cash",
+          "Cash",
+          "Equity",
+          "Equity Crypto",
+          "Real Estate",
+          "Debt Debt",
+          "Portfolio Allocation 2020 Portf",
+          "olio Allocation 2024"
+        ],
+        "text_inside_image": "Portfolio Allocation 2020 Portfolio Allocation 2024\nCash\nCrypto Cash\nReal Estate\nEquity\nEquity Crypto\nGold\nReal Estate\nGold\nDebt Debt",
+        "question_dependency": "required_to_solve",
+        "complexity_level": "high",
+        "confidence": 0.95
+      }
+    },
+    {
+      "asset_id": "21ae9fd3_page1_visual4",
+      "page_number": 1,
+      "asset_type": "table",
+      "image_path": "/outputs/21ae9fd3/21ae9fd3_page1_visual4.png",
+      "set_title": "Investment Portfolio Allocation",
+      "question_range": {
+        "start": 35,
+        "end": 38
+      },
+      "primary_question_number": "35",
+      "used_by_questions": [
+        "35",
+        "36",
+        "37",
+        "38"
+      ],
+      "instruction_text": "DI SET 3 — Investment Portfolio Allocation  (Q35–Q38)",
+      "mapping_reason": "Set-based mapping Q35–Q38",
+      "confidence": 0.95,
+      "metadata": {
+        "detected_type": "table",
+        "possible_subject": null,
+        "possible_topic": null,
+        "contains": [
+          "rows",
+          "columns",
+          "cells"
+        ],
+        "labels_detected": [
+          "Maharashtra 82",
+          "UP 67",
+          "State-wise Literacy Rate - Cens",
+          "60 70 80 90 100",
+          "7 India Average",
+          "74",
+          "India Avg 74",
+          "Literacy Rate",
+          "Jharkhand 66",
+          "Rajasthan 66",
+          "Kerala 96",
+          "Gujarat 78",
+          "MP 69",
+          "us Data",
+          "Bihar 63",
+          "Himachal i 82"
+        ],
+        "text_inside_image": "State-wise Literacy Rate - Census Data\nHimachal i 82.8% — 7 India Average (74%)\nKerala 96.2%\nGujarat 78.0%\nMaharashtra 82.9%\nIndia Avg 74.0%\n\nJharkhand 66.4% I\nMP 69.3% |\nUP 67.7%\nRajasthan 66.1% 4\nBihar 63.8%\n\n60 70 80 90 100\n\nLiteracy Rate (%)",
+        "question_dependency": "required_to_solve",
+        "complexity_level": "high",
+        "confidence": 0.95
+      }
+    },
+    {
+      "asset_id": "21ae9fd3_page1_visual5",
+      "page_number": 1,
+      "asset_type": "table",
+      "image_path": "/outputs/21ae9fd3/21ae9fd3_page1_visual5.png",
+      "set_title": "Investment Portfolio Allocation",
+      "question_range": {
+        "start": 35,
+        "end": 38
+      },
+      "primary_question_number": "35",
+      "used_by_questions": [
+        "35",
+        "36",
+        "37",
+        "38"
+      ],
+      "instruction_text": "DI SET 3 — Investment Portfolio Allocation  (Q35–Q38)",
+      "mapping_reason": "Set-based mapping Q35–Q38",
+      "confidence": 0.95,
+      "metadata": {
+        "detected_type": "table",
+        "possible_subject": "DILR",
+        "possible_topic": "Data Interpretation",
+        "contains": [
+          "rows",
+          "columns",
+          "cells"
+        ],
+        "labels_detected": [
+          "EBITDA Margin",
+          "NovaCorp - Quarterly Revenue",
+          "23 Q2",
+          "21",
+          "2 22",
+          "19",
+          "2500 EBITDA Margin",
+          "mmm Revenue",
+          "23",
+          "2 Cr",
+          "Q1",
+          "1500",
+          "iy",
+          "22 Q3",
+          "24",
+          "22 Q2",
+          "v 2000",
+          "500",
+          "18",
+          "23 Q3"
+        ],
+        "text_inside_image": "NovaCorp - Quarterly Revenue & EBITDA Margin\nmmm Revenue (2 Cr)\n2500 EBITDA Margin (%) / 24\n23\nv 2000\n2 22\nG\n© 1500\n© 21\n3\niy\n3 1000 20\na\n19\n500\n18\n(0)\nQ1'22 Q2'22 Q3'22 Q4'22 Q1'23 Q2'23 Q3'23 Q4'23",
+        "question_dependency": "required_to_solve",
+        "complexity_level": "high",
+        "confidence": 0.95
+      }
+    }
+  ]
+}

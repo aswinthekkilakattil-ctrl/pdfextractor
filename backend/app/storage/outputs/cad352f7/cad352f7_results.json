@@ -1,0 +1,274 @@
+{
+  "file_id": "cad352f7",
+  "total_pages": 15,
+  "total_questions": 66,
+  "total_visuals": 5,
+  "pipeline": "docx",
+  "visuals": [
+    {
+      "asset_id": "cad352f7_page1_visual1",
+      "page_number": 1,
+      "asset_type": "table",
+      "image_path": "/outputs/cad352f7/cad352f7_page1_visual1.png",
+      "set_title": "Revenue Comparison",
+      "question_range": {
+        "start": 25,
+        "end": 29
+      },
+      "primary_question_number": "25",
+      "used_by_questions": [
+        "25",
+        "26",
+        "27",
+        "28",
+        "29"
+      ],
+      "instruction_text": "DI SET 1 — Revenue Comparison  (Q25–Q29)",
+      "mapping_reason": "Set-based mapping Q25–Q29",
+      "confidence": 0.95,
+      "metadata": {
+        "detected_type": "table",
+        "possible_subject": "DILR",
+        "possible_topic": "Data Interpretation",
+        "contains": [
+          "rows",
+          "columns",
+          "cells"
+        ],
+        "labels_detected": [
+          "TechCorp FinEdge RetailMax Heal",
+          "FY 2022 vs FY 2023",
+          "c 3100",
+          "3000 2800 2700 3600",
+          "2000 1900",
+          "1000",
+          "5000",
+          "6000 5800",
+          "te 4200",
+          "Revenue Comparison",
+          "6400",
+          "8000",
+          "2 5100",
+          "mmm FY 2022",
+          "thPlus EduVision",
+          "7000 mmm FY 2023",
+          "g 4000 3500"
+        ],
+        "text_inside_image": "Revenue Comparison: FY 2022 vs FY 2023\n8000\nmmm FY 2022\n7000 mmm FY 2023\n6400\n6000 5800\n2 5100\n© 5000\nte 4200\ng 4000 3500\nc 3100\n$ 3000 2800 2700 3600\n= 2000 1900\n1000\n0\nTechCorp FinEdge RetailMax HealthPlus EduVision",
+        "question_dependency": "required_to_solve",
+        "complexity_level": "high",
+        "confidence": 0.95
+      }
+    },
+    {
+      "asset_id": "cad352f7_page1_visual2",
+      "page_number": 1,
+      "asset_type": "pie_chart",
+      "image_path": "/outputs/cad352f7/cad352f7_page1_visual2.png",
+      "set_title": "India's Trade Balance",
+      "question_range": {
+        "start": 30,
+        "end": 34
+      },
+      "primary_question_number": "30",
+      "used_by_questions": [
+        "30",
+        "31",
+        "32",
+        "33",
+        "34"
+      ],
+      "instruction_text": "DI SET 2 — India's Trade Balance  (Q30–Q34)",
+      "mapping_reason": "Set-based mapping Q30–Q34",
+      "confidence": 0.95,
+      "metadata": {
+        "detected_type": "pie_chart",
+        "possible_subject": "DILR",
+        "possible_topic": "Data Interpretation",
+        "contains": [
+          "slices",
+          "labels",
+          "percentages"
+        ],
+        "labels_detected": [
+          "s Trade Balance - 2023",
+          "Sep Oct Nov Dec",
+          "ao Pa a",
+          "Exports",
+          "120",
+          "USD Billion",
+          "180 z",
+          "wT",
+          "oes i",
+          "Surplus",
+          "a 160 oot aed",
+          "India",
+          "140",
+          "Imports",
+          "wo",
+          "La",
+          "200",
+          "Deficit",
+          "Jan Feb Mar Apr May Jun Jul Aug",
+          "Poa cae"
+        ],
+        "text_inside_image": "India's Trade Balance - 2023 (USD Billion)\n=@= Exports ($B)\n200 = Imports ($B)\nSurplus\nDeficit\n180 z\n8 = “\n= oes i ¢\nao Pa a ? .\na 160 oot aed “wT\nwo “-\n° Poa cae\nLa ¢\n140 =\n120\nJan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec",
+        "question_dependency": "required_to_solve",
+        "complexity_level": "high",
+        "confidence": 0.8
+      }
+    },
+    {
+      "asset_id": "cad352f7_page1_visual3",
+      "page_number": 1,
+      "asset_type": "pie_chart",
+      "image_path": "/outputs/cad352f7/cad352f7_page1_visual3.png",
+      "set_title": "GDP Composition",
+      "question_range": {
+        "start": 35,
+        "end": 38
+      },
+      "primary_question_number": "35",
+      "used_by_questions": [
+        "35",
+        "36",
+        "37",
+        "38"
+      ],
+      "instruction_text": "DI SET 3 — GDP Composition  (Q35–Q38)",
+      "mapping_reason": "Set-based mapping Q35–Q38",
+      "confidence": 0.95,
+      "metadata": {
+        "detected_type": "pie_chart",
+        "possible_subject": "DILR",
+        "possible_topic": "Data Interpretation",
+        "contains": [
+          "slices",
+          "labels",
+          "percentages"
+        ],
+        "labels_detected": [
+          "ition 2023",
+          "Industry",
+          "12",
+          "Agriculture Agriculture",
+          "Govt Spending Govt Spending",
+          "13",
+          "Others",
+          "GDP Composition 2018 GDP Compos",
+          "Services"
+        ],
+        "text_inside_image": "GDP Composition 2018 GDP Composition 2023\nOthers ; Others\nAgriculture Agriculture ;\nGovt Spending Govt Spending\n12% 13%\nIndustry\nIndustry\nServices\nServices",
+        "question_dependency": "required_to_solve",
+        "complexity_level": "high",
+        "confidence": 0.95
+      }
+    },
+    {
+      "asset_id": "cad352f7_page1_visual4",
+      "page_number": 1,
+      "asset_type": "table",
+      "image_path": "/outputs/cad352f7/cad352f7_page1_visual4.png",
+      "set_title": "GDP Composition",
+      "question_range": {
+        "start": 35,
+        "end": 38
+      },
+      "primary_question_number": "35",
+      "used_by_questions": [
+        "35",
+        "36",
+        "37",
+        "38"
+      ],
+      "instruction_text": "DI SET 3 — GDP Composition  (Q35–Q38)",
+      "mapping_reason": "Set-based mapping Q35–Q38",
+      "confidence": 0.95,
+      "metadata": {
+        "detected_type": "table",
+        "possible_subject": "DILR",
+        "possible_topic": "Data Interpretation",
+        "contains": [
+          "rows",
+          "columns",
+          "cells"
+        ],
+        "labels_detected": [
+          "Online",
+          "Mm Export",
+          "800",
+          "Quarterly Sales Breakdown - Ret",
+          "te",
+          "1000",
+          "ailMax Ltd",
+          "Ql 2024",
+          "400",
+          "200",
+          "O 600",
+          "jess offline",
+          "Ql 2023 Q2 2023 Q3 2023 Q4 2023",
+          "ov"
+        ],
+        "text_inside_image": "Quarterly Sales Breakdown - RetailMax Ltd.\nOnline\n1000 + jess offline\nMm Export\n800\n2\n2\nO 600\nte\na\nov\n& 400\n200\n(0)\nQl 2023 Q2 2023 Q3 2023 Q4 2023 Ql 2024",
+        "question_dependency": "required_to_solve",
+        "complexity_level": "high",
+        "confidence": 0.95
+      }
+    },
+    {
+      "asset_id": "cad352f7_page1_visual5",
+      "page_number": 1,
+      "asset_type": "pie_chart",
+      "image_path": "/outputs/cad352f7/cad352f7_page1_visual5.png",
+      "set_title": "GDP Composition",
+      "question_range": {
+        "start": 35,
+        "end": 38
+      },
+      "primary_question_number": "35",
+      "used_by_questions": [
+        "35",
+        "36",
+        "37",
+        "38"
+      ],
+      "instruction_text": "DI SET 3 — GDP Composition  (Q35–Q38)",
+      "mapping_reason": "Set-based mapping Q35–Q38",
+      "confidence": 0.95,
+      "metadata": {
+        "detected_type": "pie_chart",
+        "possible_subject": "DILR",
+        "possible_topic": "Data Interpretation",
+        "contains": [
+          "slices",
+          "labels",
+          "percentages"
+        ],
+        "labels_detected": [
+          "hmedabad",
+          "Aa ow",
+          "70",
+          "76 S",
+          "72",
+          "angalore",
+          "population in millions",
+          "GDP vs HDI - Top 10 Indian Citi",
+          "es",
+          "eo",
+          "74",
+          "bai",
+          "68 qeeur",
+          "GDP",
+          "100 150 200 250 300",
+          "Thousand Crore",
+          "bubble size",
+          "78"
+        ],
+        "text_inside_image": "GDP vs HDI - Top 10 Indian Cities (bubble size = population in millions)\nangalore\n0.78\no\n0.76 S$ bai\neo:\n0.74 '\nAa ow\n= hmedabad\n0.72\ne ,\n0.70\n0.68 qeeur\neo\"\n100 150 200 250 300\nGDP (% Thousand Crore)",
+        "question_dependency": "required_to_solve",
+        "complexity_level": "high",
+        "confidence": 0.8
+      }
+    }
+  ]
+}

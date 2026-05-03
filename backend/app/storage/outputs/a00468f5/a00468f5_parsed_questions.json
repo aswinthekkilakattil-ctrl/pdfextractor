@@ -1,0 +1,1661 @@
+[
+  {
+    "question_number": "1",
+    "passage_id": 1,
+    "section": "VARC",
+    "module": "Reading Comprehension",
+    "paragraph": "The concept of degrowth has re-entered mainstream policy discourse with a ferocity that its proponents argue is commensurate with the ecological crisis confronting humanity. Unlike steady-state economics, which seeks a stable throughput of resources, degrowth explicitly advocates for a planned reduction in economic activity in wealthy nations—a contraction calibrated to bring resource consumption within planetary boundaries while redistributing the gains of reduced working hours and enhanced public goods. Critics from both the left and the right find the proposition electorally toxic and economically incoherent; yet the degrowth literature has grown sophisticated in its rejoinders. The Hicksian-income framework, deployed by orthodox economists to rebut degrowth, holds that sustainable income is the maximum one can consume while leaving capital—including natural capital—intact. Degrowthers invert this logic: because natural capital is genuinely irreplaceable (no manufactured capital substitutes for a stable atmosphere or functioning biosphere), the Hicksian calculus itself demands contraction when the depreciation of natural capital is honestly accounted for. The debate thus pivots on a single contested empirical question: are the productive services of natural capital substitutable, and if so, to what degree? A more radical strand within the degrowth movement draws on post-colonial theory to argue that \"growth\" has always been a mechanism of extraction—first territorial, then financial—that transfers value from periphery to core. In this reading, GDP growth in the Global North is structurally predicated on the ecological and labour-surplus of the Global South; degrowth in the North is therefore not austerity but restitution. This framing has attracted fierce pushback from development economists who argue that it romanticises subsistence and forecloses the aspirations of populations that have legitimate claims to material improvement. Empirically, the case studies invoked by degrowth advocates—Cuba's \"Special Period,\" Kerala's high-HDI/low-GDP model, and the post-war European reconstruction—are all contested. Each exhibits a confound that complicates causal inference: Cuba's contraction was involuntary and imposed severe welfare losses before social indicators stabilised; Kerala's achievements occurred within a larger Indian economy growing at 7%, providing remittances and fiscal transfers; post-war reconstruction conflates the rebuilding of physical capital with genuine degrowth. What degrowthers need but have not yet produced is a credible large-scale implementation mechanism that does not rely on authoritarian enforcement or on the happy accident of crisis.",
+    "question": "The author's primary purpose in the passage is to:",
+    "options": [
+      {
+        "label": "A",
+        "text": "champion the degrowth movement as a necessary corrective to ecological overshoot."
+      },
+      {
+        "label": "B",
+        "text": "evaluate the degrowth proposition by cataloguing both its argumentative strengths and its evidentiary weaknesses."
+      },
+      {
+        "label": "C",
+        "text": "demonstrate that orthodox economics is inherently incapable of addressing ecological crises."
+      },
+      {
+        "label": "D",
+        "text": "argue that the Global South must decouple growth from development before the Global North adopts degrowth."
+      }
+    ],
+    "correct_answer": "B",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "2",
+    "passage_id": 1,
+    "section": "VARC",
+    "module": "Reading Comprehension",
+    "paragraph": "The concept of degrowth has re-entered mainstream policy discourse with a ferocity that its proponents argue is commensurate with the ecological crisis confronting humanity. Unlike steady-state economics, which seeks a stable throughput of resources, degrowth explicitly advocates for a planned reduction in economic activity in wealthy nations—a contraction calibrated to bring resource consumption within planetary boundaries while redistributing the gains of reduced working hours and enhanced public goods. Critics from both the left and the right find the proposition electorally toxic and economically incoherent; yet the degrowth literature has grown sophisticated in its rejoinders. The Hicksian-income framework, deployed by orthodox economists to rebut degrowth, holds that sustainable income is the maximum one can consume while leaving capital—including natural capital—intact. Degrowthers invert this logic: because natural capital is genuinely irreplaceable (no manufactured capital substitutes for a stable atmosphere or functioning biosphere), the Hicksian calculus itself demands contraction when the depreciation of natural capital is honestly accounted for. The debate thus pivots on a single contested empirical question: are the productive services of natural capital substitutable, and if so, to what degree? A more radical strand within the degrowth movement draws on post-colonial theory to argue that \"growth\" has always been a mechanism of extraction—first territorial, then financial—that transfers value from periphery to core. In this reading, GDP growth in the Global North is structurally predicated on the ecological and labour-surplus of the Global South; degrowth in the North is therefore not austerity but restitution. This framing has attracted fierce pushback from development economists who argue that it romanticises subsistence and forecloses the aspirations of populations that have legitimate claims to material improvement. Empirically, the case studies invoked by degrowth advocates—Cuba's \"Special Period,\" Kerala's high-HDI/low-GDP model, and the post-war European reconstruction—are all contested. Each exhibits a confound that complicates causal inference: Cuba's contraction was involuntary and imposed severe welfare losses before social indicators stabilised; Kerala's achievements occurred within a larger Indian economy growing at 7%, providing remittances and fiscal transfers; post-war reconstruction conflates the rebuilding of physical capital with genuine degrowth. What degrowthers need but have not yet produced is a credible large-scale implementation mechanism that does not rely on authoritarian enforcement or on the happy accident of crisis.",
+    "question": "According to the passage, degrowthers use the Hicksian-income framework to:",
+    "options": [
+      {
+        "label": "A",
+        "text": "endorse the substitutability of natural capital with manufactured capital."
+      },
+      {
+        "label": "B",
+        "text": "argue that genuine sustainability requires accounting for irreplaceable natural capital, implying contraction."
+      },
+      {
+        "label": "C",
+        "text": "concede that GDP growth can be made ecologically sustainable through green technology."
+      },
+      {
+        "label": "D",
+        "text": "show that steady-state economics and degrowth are conceptually identical."
+      }
+    ],
+    "correct_answer": "B",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "3",
+    "passage_id": 1,
+    "section": "VARC",
+    "module": "Reading Comprehension",
+    "paragraph": "The concept of degrowth has re-entered mainstream policy discourse with a ferocity that its proponents argue is commensurate with the ecological crisis confronting humanity. Unlike steady-state economics, which seeks a stable throughput of resources, degrowth explicitly advocates for a planned reduction in economic activity in wealthy nations—a contraction calibrated to bring resource consumption within planetary boundaries while redistributing the gains of reduced working hours and enhanced public goods. Critics from both the left and the right find the proposition electorally toxic and economically incoherent; yet the degrowth literature has grown sophisticated in its rejoinders. The Hicksian-income framework, deployed by orthodox economists to rebut degrowth, holds that sustainable income is the maximum one can consume while leaving capital—including natural capital—intact. Degrowthers invert this logic: because natural capital is genuinely irreplaceable (no manufactured capital substitutes for a stable atmosphere or functioning biosphere), the Hicksian calculus itself demands contraction when the depreciation of natural capital is honestly accounted for. The debate thus pivots on a single contested empirical question: are the productive services of natural capital substitutable, and if so, to what degree? A more radical strand within the degrowth movement draws on post-colonial theory to argue that \"growth\" has always been a mechanism of extraction—first territorial, then financial—that transfers value from periphery to core. In this reading, GDP growth in the Global North is structurally predicated on the ecological and labour-surplus of the Global South; degrowth in the North is therefore not austerity but restitution. This framing has attracted fierce pushback from development economists who argue that it romanticises subsistence and forecloses the aspirations of populations that have legitimate claims to material improvement. Empirically, the case studies invoked by degrowth advocates—Cuba's \"Special Period,\" Kerala's high-HDI/low-GDP model, and the post-war European reconstruction—are all contested. Each exhibits a confound that complicates causal inference: Cuba's contraction was involuntary and imposed severe welfare losses before social indicators stabilised; Kerala's achievements occurred within a larger Indian economy growing at 7%, providing remittances and fiscal transfers; post-war reconstruction conflates the rebuilding of physical capital with genuine degrowth. What degrowthers need but have not yet produced is a credible large-scale implementation mechanism that does not rely on authoritarian enforcement or on the happy accident of crisis.",
+    "question": "The phrase \"restitution rather than austerity\" in the context of the post-colonial degrowth argument implies that:",
+    "options": [
+      {
+        "label": "A",
+        "text": "degrowth in wealthy nations would merely replicate the austerity programmes imposed on debtor nations by the IMF."
+      },
+      {
+        "label": "B",
+        "text": "reducing consumption in the Global North corrects a historical extraction of value and is not a sacrifice."
+      },
+      {
+        "label": "C",
+        "text": "the Global South should impose reparations on wealthy nations before degrowth can be legitimated."
+      },
+      {
+        "label": "D",
+        "text": "austerity and degrowth are identical in their distributional consequences."
+      }
+    ],
+    "correct_answer": "B",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "4",
+    "passage_id": 1,
+    "section": "VARC",
+    "module": "Reading Comprehension",
+    "paragraph": "The concept of degrowth has re-entered mainstream policy discourse with a ferocity that its proponents argue is commensurate with the ecological crisis confronting humanity. Unlike steady-state economics, which seeks a stable throughput of resources, degrowth explicitly advocates for a planned reduction in economic activity in wealthy nations—a contraction calibrated to bring resource consumption within planetary boundaries while redistributing the gains of reduced working hours and enhanced public goods. Critics from both the left and the right find the proposition electorally toxic and economically incoherent; yet the degrowth literature has grown sophisticated in its rejoinders. The Hicksian-income framework, deployed by orthodox economists to rebut degrowth, holds that sustainable income is the maximum one can consume while leaving capital—including natural capital—intact. Degrowthers invert this logic: because natural capital is genuinely irreplaceable (no manufactured capital substitutes for a stable atmosphere or functioning biosphere), the Hicksian calculus itself demands contraction when the depreciation of natural capital is honestly accounted for. The debate thus pivots on a single contested empirical question: are the productive services of natural capital substitutable, and if so, to what degree? A more radical strand within the degrowth movement draws on post-colonial theory to argue that \"growth\" has always been a mechanism of extraction—first territorial, then financial—that transfers value from periphery to core. In this reading, GDP growth in the Global North is structurally predicated on the ecological and labour-surplus of the Global South; degrowth in the North is therefore not austerity but restitution. This framing has attracted fierce pushback from development economists who argue that it romanticises subsistence and forecloses the aspirations of populations that have legitimate claims to material improvement. Empirically, the case studies invoked by degrowth advocates—Cuba's \"Special Period,\" Kerala's high-HDI/low-GDP model, and the post-war European reconstruction—are all contested. Each exhibits a confound that complicates causal inference: Cuba's contraction was involuntary and imposed severe welfare losses before social indicators stabilised; Kerala's achievements occurred within a larger Indian economy growing at 7%, providing remittances and fiscal transfers; post-war reconstruction conflates the rebuilding of physical capital with genuine degrowth. What degrowthers need but have not yet produced is a credible large-scale implementation mechanism that does not rely on authoritarian enforcement or on the happy accident of crisis.",
+    "question": "Which of the following, if true, would most strengthen the development economists' pushback mentioned in the third paragraph?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Countries in the Global South that pursued import-substitution industrialisation saw lower HDI gains than those that integrated into global supply chains."
+      },
+      {
+        "label": "B",
+        "text": "Life expectancy in sub-Saharan Africa has risen faster in decades with higher commodity-export revenue."
+      },
+      {
+        "label": "C",
+        "text": "Post-colonial theorists have understated the role of domestic governance failures in South-South inequality."
+      },
+      {
+        "label": "D",
+        "text": "Both A and B"
+      }
+    ],
+    "correct_answer": "D",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "5",
+    "passage_id": 1,
+    "section": "VARC",
+    "module": "Reading Comprehension",
+    "paragraph": "The concept of degrowth has re-entered mainstream policy discourse with a ferocity that its proponents argue is commensurate with the ecological crisis confronting humanity. Unlike steady-state economics, which seeks a stable throughput of resources, degrowth explicitly advocates for a planned reduction in economic activity in wealthy nations—a contraction calibrated to bring resource consumption within planetary boundaries while redistributing the gains of reduced working hours and enhanced public goods. Critics from both the left and the right find the proposition electorally toxic and economically incoherent; yet the degrowth literature has grown sophisticated in its rejoinders. The Hicksian-income framework, deployed by orthodox economists to rebut degrowth, holds that sustainable income is the maximum one can consume while leaving capital—including natural capital—intact. Degrowthers invert this logic: because natural capital is genuinely irreplaceable (no manufactured capital substitutes for a stable atmosphere or functioning biosphere), the Hicksian calculus itself demands contraction when the depreciation of natural capital is honestly accounted for. The debate thus pivots on a single contested empirical question: are the productive services of natural capital substitutable, and if so, to what degree? A more radical strand within the degrowth movement draws on post-colonial theory to argue that \"growth\" has always been a mechanism of extraction—first territorial, then financial—that transfers value from periphery to core. In this reading, GDP growth in the Global North is structurally predicated on the ecological and labour-surplus of the Global South; degrowth in the North is therefore not austerity but restitution. This framing has attracted fierce pushback from development economists who argue that it romanticises subsistence and forecloses the aspirations of populations that have legitimate claims to material improvement. Empirically, the case studies invoked by degrowth advocates—Cuba's \"Special Period,\" Kerala's high-HDI/low-GDP model, and the post-war European reconstruction—are all contested. Each exhibits a confound that complicates causal inference: Cuba's contraction was involuntary and imposed severe welfare losses before social indicators stabilised; Kerala's achievements occurred within a larger Indian economy growing at 7%, providing remittances and fiscal transfers; post-war reconstruction conflates the rebuilding of physical capital with genuine degrowth. What degrowthers need but have not yet produced is a credible large-scale implementation mechanism that does not rely on authoritarian enforcement or on the happy accident of crisis.",
+    "question": "The author describes Cuba's \"Special Period\" as a \"confound\" most likely because:",
+    "options": [
+      {
+        "label": "A",
+        "text": "the welfare improvements were caused by degrowth rather than by the lifting of the US embargo."
+      },
+      {
+        "label": "B",
+        "text": "the contraction was externally imposed and accompanied by welfare losses, making it unsuitable as a voluntary degrowth model."
+      },
+      {
+        "label": "C",
+        "text": "Cuba's economy was never integrated into global capital flows, making comparisons with wealthy nations invalid."
+      },
+      {
+        "label": "D",
+        "text": "the Special Period proved that involuntary contraction is superior to planned degrowth in achieving social goals."
+      }
+    ],
+    "correct_answer": "B",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "6",
+    "passage_id": 1,
+    "section": "VARC",
+    "module": "Reading Comprehension",
+    "paragraph": "The concept of degrowth has re-entered mainstream policy discourse with a ferocity that its proponents argue is commensurate with the ecological crisis confronting humanity. Unlike steady-state economics, which seeks a stable throughput of resources, degrowth explicitly advocates for a planned reduction in economic activity in wealthy nations—a contraction calibrated to bring resource consumption within planetary boundaries while redistributing the gains of reduced working hours and enhanced public goods. Critics from both the left and the right find the proposition electorally toxic and economically incoherent; yet the degrowth literature has grown sophisticated in its rejoinders. The Hicksian-income framework, deployed by orthodox economists to rebut degrowth, holds that sustainable income is the maximum one can consume while leaving capital—including natural capital—intact. Degrowthers invert this logic: because natural capital is genuinely irreplaceable (no manufactured capital substitutes for a stable atmosphere or functioning biosphere), the Hicksian calculus itself demands contraction when the depreciation of natural capital is honestly accounted for. The debate thus pivots on a single contested empirical question: are the productive services of natural capital substitutable, and if so, to what degree? A more radical strand within the degrowth movement draws on post-colonial theory to argue that \"growth\" has always been a mechanism of extraction—first territorial, then financial—that transfers value from periphery to core. In this reading, GDP growth in the Global North is structurally predicated on the ecological and labour-surplus of the Global South; degrowth in the North is therefore not austerity but restitution. This framing has attracted fierce pushback from development economists who argue that it romanticises subsistence and forecloses the aspirations of populations that have legitimate claims to material improvement. Empirically, the case studies invoked by degrowth advocates—Cuba's \"Special Period,\" Kerala's high-HDI/low-GDP model, and the post-war European reconstruction—are all contested. Each exhibits a confound that complicates causal inference: Cuba's contraction was involuntary and imposed severe welfare losses before social indicators stabilised; Kerala's achievements occurred within a larger Indian economy growing at 7%, providing remittances and fiscal transfers; post-war reconstruction conflates the rebuilding of physical capital with genuine degrowth. What degrowthers need but have not yet produced is a credible large-scale implementation mechanism that does not rely on authoritarian enforcement or on the happy accident of crisis.",
+    "question": "The passage implies that a convincing empirical case for degrowth would require:",
+    "options": [
+      {
+        "label": "A",
+        "text": "historical data showing that all periods of GDP contraction improve ecological indicators."
+      },
+      {
+        "label": "B",
+        "text": "a causal demonstration of a large-scale, non-coerced implementation that did not depend on crisis conditions."
+      },
+      {
+        "label": "C",
+        "text": "replication of the Kerala model across at least three other sub-national economies."
+      },
+      {
+        "label": "D",
+        "text": "proof that the Hicksian framework is logically inconsistent even when natural capital is treated as substitutable."
+      }
+    ],
+    "correct_answer": "B",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "7",
+    "passage_id": 2,
+    "section": "VARC",
+    "module": "Reading Comprehension",
+    "paragraph": "In the philosophy of mind, the \"hard problem\" of consciousness—as David Chalmers coined it—distinguishes the explanatory gap that yawns between any complete functional account of neural processing and the first-person phenomenal character of experience. Explaining why there is \"something it is like\" to see red, or feel pain, seems to require more than mapping neural correlates: it requires bridging an ontological chasm between the objective and the subjective. Physicalists have responded with eliminativist, illusionist, and higher-order representational theories, each attempting to dissolve rather than cross the chasm. The illusionist position, associated with Keith Frankish, holds that phenomenal consciousness as ordinarily conceived—with its intrinsic, non-representational \"qualia\"—simply does not exist. What we mistake for raw feel is itself a higher-order representation whose content is systematically misleading. Critics charge that illusionism is self-undermining: if the illusion of phenomenal experience is itself something it is like to undergo, the hard problem resurfaces at the level of the illusion. Frankish's response is that this objection conflates the representation with the represented: there need be no phenomenal character to the representing state itself. Integrated Information Theory (IIT), by contrast, takes phenomenology with full seriousness and attempts to derive the properties of consciousness mathematically from a measure of irreducible causal power (Φ). A system is conscious to the degree that it cannot be decomposed into non-interacting parts without loss of information. IIT predicts, controversially, that the cerebellum—with its highly modular, largely feedforward architecture—is nearly unconscious despite containing four times as many neurons as the cortex, and that certain simple recurrent networks could be more conscious than complex feedforward deep-learning architectures. The recent signatories to the \"New York Declaration on Animal Consciousness\" have pushed the debate toward practical ethics: if consciousness is likely distributed across taxa well beyond mammals—encompassing fish, cephalopods, and possibly certain arthropods—the moral calculus of how billions of animals are raised and slaughtered demands urgent revision. Whether IIT or any rival theory ever achieves consensus, the ethical implications of even a probabilistic attribution of sentience are profound and, advocates argue, cannot await scientific resolution.",
+    "question": "The \"hard problem\" of consciousness, as described in the passage, is hard because:",
+    "options": [
+      {
+        "label": "A",
+        "text": "neuroscience currently lacks the instruments to map all neural correlates of experience."
+      },
+      {
+        "label": "B",
+        "text": "no functional account of information processing can, in principle, explain why experience has subjective character."
+      },
+      {
+        "label": "C",
+        "text": "philosophers disagree about the definition of consciousness, making empirical tests impossible."
+      },
+      {
+        "label": "D",
+        "text": "the brain's complexity exceeds the modelling capacity of current computational resources."
+      }
+    ],
+    "correct_answer": "B",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "8",
+    "passage_id": 2,
+    "section": "VARC",
+    "module": "Reading Comprehension",
+    "paragraph": "In the philosophy of mind, the \"hard problem\" of consciousness—as David Chalmers coined it—distinguishes the explanatory gap that yawns between any complete functional account of neural processing and the first-person phenomenal character of experience. Explaining why there is \"something it is like\" to see red, or feel pain, seems to require more than mapping neural correlates: it requires bridging an ontological chasm between the objective and the subjective. Physicalists have responded with eliminativist, illusionist, and higher-order representational theories, each attempting to dissolve rather than cross the chasm. The illusionist position, associated with Keith Frankish, holds that phenomenal consciousness as ordinarily conceived—with its intrinsic, non-representational \"qualia\"—simply does not exist. What we mistake for raw feel is itself a higher-order representation whose content is systematically misleading. Critics charge that illusionism is self-undermining: if the illusion of phenomenal experience is itself something it is like to undergo, the hard problem resurfaces at the level of the illusion. Frankish's response is that this objection conflates the representation with the represented: there need be no phenomenal character to the representing state itself. Integrated Information Theory (IIT), by contrast, takes phenomenology with full seriousness and attempts to derive the properties of consciousness mathematically from a measure of irreducible causal power (Φ). A system is conscious to the degree that it cannot be decomposed into non-interacting parts without loss of information. IIT predicts, controversially, that the cerebellum—with its highly modular, largely feedforward architecture—is nearly unconscious despite containing four times as many neurons as the cortex, and that certain simple recurrent networks could be more conscious than complex feedforward deep-learning architectures. The recent signatories to the \"New York Declaration on Animal Consciousness\" have pushed the debate toward practical ethics: if consciousness is likely distributed across taxa well beyond mammals—encompassing fish, cephalopods, and possibly certain arthropods—the moral calculus of how billions of animals are raised and slaughtered demands urgent revision. Whether IIT or any rival theory ever achieves consensus, the ethical implications of even a probabilistic attribution of sentience are profound and, advocates argue, cannot await scientific resolution.",
+    "question": "Which of the following is the most accurate summary of Frankish's illusionism?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Phenomenal consciousness exists but is produced by higher-order neural representations."
+      },
+      {
+        "label": "B",
+        "text": "The apparent raw feels of experience are real, but our introspective access to them is unreliable."
+      },
+      {
+        "label": "C",
+        "text": "Qualia as ordinarily understood do not exist; what we call phenomenal consciousness is a representational artefact that misrepresents its own nature."
+      },
+      {
+        "label": "D",
+        "text": "Consciousness is an evolutionary illusion maintained because it increases reproductive fitness."
+      }
+    ],
+    "correct_answer": "C",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "9",
+    "passage_id": 2,
+    "section": "VARC",
+    "module": "Reading Comprehension",
+    "paragraph": "In the philosophy of mind, the \"hard problem\" of consciousness—as David Chalmers coined it—distinguishes the explanatory gap that yawns between any complete functional account of neural processing and the first-person phenomenal character of experience. Explaining why there is \"something it is like\" to see red, or feel pain, seems to require more than mapping neural correlates: it requires bridging an ontological chasm between the objective and the subjective. Physicalists have responded with eliminativist, illusionist, and higher-order representational theories, each attempting to dissolve rather than cross the chasm. The illusionist position, associated with Keith Frankish, holds that phenomenal consciousness as ordinarily conceived—with its intrinsic, non-representational \"qualia\"—simply does not exist. What we mistake for raw feel is itself a higher-order representation whose content is systematically misleading. Critics charge that illusionism is self-undermining: if the illusion of phenomenal experience is itself something it is like to undergo, the hard problem resurfaces at the level of the illusion. Frankish's response is that this objection conflates the representation with the represented: there need be no phenomenal character to the representing state itself. Integrated Information Theory (IIT), by contrast, takes phenomenology with full seriousness and attempts to derive the properties of consciousness mathematically from a measure of irreducible causal power (Φ). A system is conscious to the degree that it cannot be decomposed into non-interacting parts without loss of information. IIT predicts, controversially, that the cerebellum—with its highly modular, largely feedforward architecture—is nearly unconscious despite containing four times as many neurons as the cortex, and that certain simple recurrent networks could be more conscious than complex feedforward deep-learning architectures. The recent signatories to the \"New York Declaration on Animal Consciousness\" have pushed the debate toward practical ethics: if consciousness is likely distributed across taxa well beyond mammals—encompassing fish, cephalopods, and possibly certain arthropods—the moral calculus of how billions of animals are raised and slaughtered demands urgent revision. Whether IIT or any rival theory ever achieves consensus, the ethical implications of even a probabilistic attribution of sentience are profound and, advocates argue, cannot await scientific resolution.",
+    "question": "The critic's charge that illusionism is \"self-undermining\" is best paraphrased as:",
+    "options": [
+      {
+        "label": "A",
+        "text": "if phenomenal consciousness is an illusion, then the theory of illusionism is also an illusion and therefore untrustworthy."
+      },
+      {
+        "label": "B",
+        "text": "the illusion itself, insofar as it is experienced, reinstates precisely the phenomenal character that illusionism denies."
+      },
+      {
+        "label": "C",
+        "text": "Frankish's distinction between representation and represented is scientifically untestable."
+      },
+      {
+        "label": "D",
+        "text": "illusionism presupposes a dualist ontology that contradicts its physicalist commitments."
+      }
+    ],
+    "correct_answer": "B",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "10",
+    "passage_id": 2,
+    "section": "VARC",
+    "module": "Reading Comprehension",
+    "paragraph": "In the philosophy of mind, the \"hard problem\" of consciousness—as David Chalmers coined it—distinguishes the explanatory gap that yawns between any complete functional account of neural processing and the first-person phenomenal character of experience. Explaining why there is \"something it is like\" to see red, or feel pain, seems to require more than mapping neural correlates: it requires bridging an ontological chasm between the objective and the subjective. Physicalists have responded with eliminativist, illusionist, and higher-order representational theories, each attempting to dissolve rather than cross the chasm. The illusionist position, associated with Keith Frankish, holds that phenomenal consciousness as ordinarily conceived—with its intrinsic, non-representational \"qualia\"—simply does not exist. What we mistake for raw feel is itself a higher-order representation whose content is systematically misleading. Critics charge that illusionism is self-undermining: if the illusion of phenomenal experience is itself something it is like to undergo, the hard problem resurfaces at the level of the illusion. Frankish's response is that this objection conflates the representation with the represented: there need be no phenomenal character to the representing state itself. Integrated Information Theory (IIT), by contrast, takes phenomenology with full seriousness and attempts to derive the properties of consciousness mathematically from a measure of irreducible causal power (Φ). A system is conscious to the degree that it cannot be decomposed into non-interacting parts without loss of information. IIT predicts, controversially, that the cerebellum—with its highly modular, largely feedforward architecture—is nearly unconscious despite containing four times as many neurons as the cortex, and that certain simple recurrent networks could be more conscious than complex feedforward deep-learning architectures. The recent signatories to the \"New York Declaration on Animal Consciousness\" have pushed the debate toward practical ethics: if consciousness is likely distributed across taxa well beyond mammals—encompassing fish, cephalopods, and possibly certain arthropods—the moral calculus of how billions of animals are raised and slaughtered demands urgent revision. Whether IIT or any rival theory ever achieves consensus, the ethical implications of even a probabilistic attribution of sentience are profound and, advocates argue, cannot await scientific resolution.",
+    "question": "IIT's prediction about the cerebellum serves primarily to:",
+    "options": [
+      {
+        "label": "A",
+        "text": "validate IIT by explaining a well-known clinical finding."
+      },
+      {
+        "label": "B",
+        "text": "illustrate how IIT generates non-obvious empirical predictions that distinguish it from neuron-count-based theories."
+      },
+      {
+        "label": "C",
+        "text": "demonstrate that feedforward architectures are computationally superior to recurrent ones."
+      },
+      {
+        "label": "D",
+        "text": "show that human consciousness is concentrated in the cortex due to higher Φ."
+      }
+    ],
+    "correct_answer": "B",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "11",
+    "passage_id": 2,
+    "section": "VARC",
+    "module": "Reading Comprehension",
+    "paragraph": "In the philosophy of mind, the \"hard problem\" of consciousness—as David Chalmers coined it—distinguishes the explanatory gap that yawns between any complete functional account of neural processing and the first-person phenomenal character of experience. Explaining why there is \"something it is like\" to see red, or feel pain, seems to require more than mapping neural correlates: it requires bridging an ontological chasm between the objective and the subjective. Physicalists have responded with eliminativist, illusionist, and higher-order representational theories, each attempting to dissolve rather than cross the chasm. The illusionist position, associated with Keith Frankish, holds that phenomenal consciousness as ordinarily conceived—with its intrinsic, non-representational \"qualia\"—simply does not exist. What we mistake for raw feel is itself a higher-order representation whose content is systematically misleading. Critics charge that illusionism is self-undermining: if the illusion of phenomenal experience is itself something it is like to undergo, the hard problem resurfaces at the level of the illusion. Frankish's response is that this objection conflates the representation with the represented: there need be no phenomenal character to the representing state itself. Integrated Information Theory (IIT), by contrast, takes phenomenology with full seriousness and attempts to derive the properties of consciousness mathematically from a measure of irreducible causal power (Φ). A system is conscious to the degree that it cannot be decomposed into non-interacting parts without loss of information. IIT predicts, controversially, that the cerebellum—with its highly modular, largely feedforward architecture—is nearly unconscious despite containing four times as many neurons as the cortex, and that certain simple recurrent networks could be more conscious than complex feedforward deep-learning architectures. The recent signatories to the \"New York Declaration on Animal Consciousness\" have pushed the debate toward practical ethics: if consciousness is likely distributed across taxa well beyond mammals—encompassing fish, cephalopods, and possibly certain arthropods—the moral calculus of how billions of animals are raised and slaughtered demands urgent revision. Whether IIT or any rival theory ever achieves consensus, the ethical implications of even a probabilistic attribution of sentience are profound and, advocates argue, cannot await scientific resolution.",
+    "question": "The author's attitude toward the ethical implications of animal consciousness research can best be described as:",
+    "options": [
+      {
+        "label": "A",
+        "text": "sceptical, because the scientific debate has not been resolved."
+      },
+      {
+        "label": "B",
+        "text": "sympathetic to the view that ethical revision is urgent even under uncertainty."
+      },
+      {
+        "label": "C",
+        "text": "neutral, presenting multiple sides without advocating any position."
+      },
+      {
+        "label": "D",
+        "text": "dismissive of IIT as a basis for moral claims."
+      }
+    ],
+    "correct_answer": "B",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "12",
+    "passage_id": null,
+    "section": "VARC",
+    "module": "Para-Jumble",
+    "paragraph": null,
+    "question": "Sentences A–D form a paragraph. Choose the correct order.",
+    "options": [
+      {
+        "label": "A",
+        "text": "BADC"
+      },
+      {
+        "label": "B",
+        "text": "BACD"
+      },
+      {
+        "label": "C",
+        "text": "ABDC"
+      },
+      {
+        "label": "D",
+        "text": "ABCD"
+      }
+    ],
+    "correct_answer": "B",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "13",
+    "passage_id": null,
+    "section": "VARC",
+    "module": "Critical Reasoning",
+    "paragraph": null,
+    "question": "Which sentence is the BEST concluding sentence for the paragraph below?",
+    "options": [
+      {
+        "label": "A",
+        "text": "The independence of central banks must therefore be constitutionally entrenched to insulate monetary policy from political cycles."
+      },
+      {
+        "label": "B",
+        "text": "The lesson is not that central banks should be abolished but that their mandate must be broadened to include distributional and financial stability objectives, requiring democratic accountability rather than technocratic insulation."
+      },
+      {
+        "label": "C",
+        "text": "Quantitative easing has conclusively proven that monetary policy can substitute for fiscal policy in addressing secular stagnation."
+      },
+      {
+        "label": "D",
+        "text": "Central banks should therefore focus exclusively on inflation targeting and leave financial stability to macroprudential regulators."
+      }
+    ],
+    "correct_answer": "B",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "14",
+    "passage_id": null,
+    "section": "VARC",
+    "module": "Critical Reasoning",
+    "paragraph": null,
+    "question": "Which of the following most weakens the argument below?",
+    "options": [
+      {
+        "label": "A",
+        "text": "High IP standards deter imitation-based catch-up growth that historically drove industrialisation in late-developer nations."
+      },
+      {
+        "label": "B",
+        "text": "FDI in knowledge-intensive industries is also correlated with political stability and contract enforcement."
+      },
+      {
+        "label": "C",
+        "text": "Some developing countries already have strong IP regimes but low FDI inflows."
+      },
+      {
+        "label": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correct_answer": "D",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "15",
+    "passage_id": null,
+    "section": "VARC",
+    "module": "Critical Reasoning",
+    "paragraph": null,
+    "question": "Assumption: \"If carbon taxes are politically feasible, they are the most cost-efficient climate policy.\" Conclusion: \"Carbon taxes are the most cost-efficient climate policy.\" Which of the following, if established, makes the conclusion valid?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Carbon taxes have been implemented in more than 50 countries."
+      },
+      {
+        "label": "B",
+        "text": "Carbon taxes are politically feasible in the countries that account for the majority of global emissions."
+      },
+      {
+        "label": "C",
+        "text": "Cost efficiency is the primary criterion for evaluating climate policy."
+      },
+      {
+        "label": "D",
+        "text": "No alternative climate policy has yet demonstrated cost efficiency comparable to carbon taxes."
+      }
+    ],
+    "correct_answer": "B",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "16",
+    "passage_id": null,
+    "section": "VARC",
+    "module": "Critical Reasoning",
+    "paragraph": null,
+    "question": "Paradox: Cities with more police officers per capita experience higher rates of reported violent crime. Which best resolves this?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Police officers commit a disproportionate share of violent crime themselves."
+      },
+      {
+        "label": "B",
+        "text": "Cities with historically high crime rates hire more officers in response—causal arrow runs from crime to policing, not vice versa."
+      },
+      {
+        "label": "C",
+        "text": "Violent crime statistics are manipulated by police departments seeking larger budgets."
+      },
+      {
+        "label": "D",
+        "text": "The relationship is spurious because both variables are driven by population density."
+      }
+    ],
+    "correct_answer": "B",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "17",
+    "passage_id": null,
+    "section": "VARC",
+    "module": "Sentence Correction / Error Identification",
+    "paragraph": null,
+    "question": "Identify the grammatically incorrect sentence:",
+    "options": [
+      {
+        "label": "A",
+        "text": "The data suggest that inflation expectations have become unanchored."
+      },
+      {
+        "label": "B",
+        "text": "Neither the finance minister nor the RBI governor were present at the press conference."
+      },
+      {
+        "label": "C",
+        "text": "It is she who bears the burden of proof in this litigation."
+      },
+      {
+        "label": "D",
+        "text": "The committee recommended that the bill be tabled for further deliberation."
+      }
+    ],
+    "correct_answer": "B",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "18",
+    "passage_id": null,
+    "section": "VARC",
+    "module": "Sentence Correction / Error Identification",
+    "paragraph": null,
+    "question": "Choose the option that best replaces the underlined portion:",
+    "options": [
+      {
+        "label": "A",
+        "text": "Since"
+      },
+      {
+        "label": "B",
+        "text": "Being as"
+      },
+      {
+        "label": "C",
+        "text": "Due to the fact that"
+      },
+      {
+        "label": "D",
+        "text": "Owing to"
+      }
+    ],
+    "correct_answer": "A",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "19",
+    "passage_id": null,
+    "section": "VARC",
+    "module": "Sentence Correction / Error Identification",
+    "paragraph": null,
+    "question": "Which sentence uses a dangling modifier?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Running late, the taxi driver was asked to take a shortcut."
+      },
+      {
+        "label": "B",
+        "text": "Having reviewed the financials, the auditors certified the accounts."
+      },
+      {
+        "label": "C",
+        "text": "Tired after the long flight, she declined the dinner invitation."
+      },
+      {
+        "label": "D",
+        "text": "Baffled by the results, the research team repeated the experiment."
+      }
+    ],
+    "correct_answer": "A",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "20",
+    "passage_id": null,
+    "section": "VARC",
+    "module": "Vocabulary",
+    "paragraph": null,
+    "question": "The word \"enervate\" most nearly means:",
+    "options": [
+      {
+        "label": "A",
+        "text": "invigorate with nervous energy"
+      },
+      {
+        "label": "B",
+        "text": "weaken or drain of vitality"
+      },
+      {
+        "label": "C",
+        "text": "agitate to the point of outrage"
+      },
+      {
+        "label": "D",
+        "text": "render imperceptible"
+      }
+    ],
+    "correct_answer": "B",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "21",
+    "passage_id": null,
+    "section": "VARC",
+    "module": "Vocabulary",
+    "paragraph": null,
+    "question": "Choose the option closest in meaning to \"to beg the question\":",
+    "options": [
+      {
+        "label": "A",
+        "text": "to raise an obvious and important question"
+      },
+      {
+        "label": "B",
+        "text": "to assume the conclusion one is trying to prove"
+      },
+      {
+        "label": "C",
+        "text": "to avoid answering a difficult question through rhetorical deflection"
+      },
+      {
+        "label": "D",
+        "text": "to entreat a superior authority for a definitive ruling"
+      }
+    ],
+    "correct_answer": "B",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "22",
+    "passage_id": null,
+    "section": "VARC",
+    "module": "TITA",
+    "paragraph": null,
+    "question": "Five sentences form a causal chain: S1: The algorithm was trained on biased data. S2: Predictions skewed against minority applicants. S3: Regulators imposed a fairness audit. S4: The company revised its training dataset. S5: Model accuracy improved across demographic groups. How many sentences occupy the same position in BOTH valid orderings?",
+    "options": [],
+    "correct_answer": null,
+    "question_type": "TITA",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "23",
+    "passage_id": null,
+    "section": "DILR",
+    "module": "TITA",
+    "paragraph": null,
+    "question": "A passage has 6 sentences. Sentences 2, 4, and 6 are \"odd sentences\" (out of place). In how many distinct ways can these 3 be rearranged among positions 2, 4, 6 such that no odd sentence returns to its original position?",
+    "options": [],
+    "correct_answer": null,
+    "question_type": "TITA",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "24",
+    "passage_id": null,
+    "section": "DILR",
+    "module": "TITA",
+    "paragraph": null,
+    "question": "In a reading comprehension passage, inference : direct = 3 : 2 and vocabulary : inference = 1 : 3. If there are 24 questions in total, how many are vocabulary questions?",
+    "options": [],
+    "correct_answer": null,
+    "question_type": "TITA",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "25",
+    "passage_id": 3,
+    "section": "DILR",
+    "module": "Data Interpretation",
+    "paragraph": "The grouped bar chart shows the revenue (I Crore) of five companies in FY 2022 and FY 2023.",
+    "question": "Which company recorded the highest absolute revenue growth from FY 2022 to FY 2023?",
+    "options": [
+      {
+        "label": "A",
+        "text": "TechCorp"
+      },
+      {
+        "label": "B",
+        "text": "FinEdge"
+      },
+      {
+        "label": "C",
+        "text": "RetailMax"
+      },
+      {
+        "label": "D",
+        "text": "HealthPlus"
+      }
+    ],
+    "correct_answer": null,
+    "question_type": "MCQ_single",
+    "is_diagram_based": true
+  },
+  {
+    "question_number": "26",
+    "passage_id": 3,
+    "section": "DILR",
+    "module": "Data Interpretation",
+    "paragraph": "The grouped bar chart shows the revenue (I Crore) of five companies in FY 2022 and FY 2023.",
+    "question": "The average revenue across all five companies in FY 2023 is approximately:",
+    "options": [
+      {
+        "label": "A",
+        "text": "I3,880 Crore"
+      },
+      {
+        "label": "B",
+        "text": "I4,080 Crore"
+      },
+      {
+        "label": "C",
+        "text": "I4,280 Crore"
+      },
+      {
+        "label": "D",
+        "text": "I4,480 Crore"
+      }
+    ],
+    "correct_answer": null,
+    "question_type": "MCQ_single",
+    "is_diagram_based": true
+  },
+  {
+    "question_number": "27",
+    "passage_id": 3,
+    "section": "DILR",
+    "module": "Data Interpretation",
+    "paragraph": "The grouped bar chart shows the revenue (I Crore) of five companies in FY 2022 and FY 2023.",
+    "question": "FinEdge's revenue declined by approximately what percentage from FY 2022 to FY 2023?",
+    "options": [
+      {
+        "label": "A",
+        "text": "6.5%"
+      },
+      {
+        "label": "B",
+        "text": "9.7%"
+      },
+      {
+        "label": "C",
+        "text": "12.5%"
+      },
+      {
+        "label": "D",
+        "text": "15.4%"
+      }
+    ],
+    "correct_answer": null,
+    "question_type": "MCQ_single",
+    "is_diagram_based": true
+  },
+  {
+    "question_number": "28",
+    "passage_id": 3,
+    "section": "DILR",
+    "module": "Data Interpretation",
+    "paragraph": "The grouped bar chart shows the revenue (I Crore) of five companies in FY 2022 and FY 2023.",
+    "question": "If TechCorp's revenue grows at the same absolute amount in FY 2024 as it did from FY 2022 to FY 2023, what will be TechCorp's FY 2024 revenue (I Crore)?",
+    "options": [
+      {
+        "label": "A",
+        "text": "5,800"
+      },
+      {
+        "label": "B",
+        "text": "6,000"
+      },
+      {
+        "label": "C",
+        "text": "6,100"
+      },
+      {
+        "label": "D",
+        "text": "6,200"
+      }
+    ],
+    "correct_answer": null,
+    "question_type": "MCQ_single",
+    "is_diagram_based": true
+  },
+  {
+    "question_number": "29",
+    "passage_id": 3,
+    "section": "DILR",
+    "module": "Data Interpretation",
+    "paragraph": "The grouped bar chart shows the revenue (I Crore) of five companies in FY 2022 and FY 2023.",
+    "question": "The combined revenue of TechCorp and HealthPlus in FY 2022 is what percentage of RetailMax's FY 2023 revenue? (Approximate)",
+    "options": [
+      {
+        "label": "A",
+        "text": "105%"
+      },
+      {
+        "label": "B",
+        "text": "110%"
+      },
+      {
+        "label": "C",
+        "text": "115%"
+      },
+      {
+        "label": "D",
+        "text": "120%"
+      }
+    ],
+    "correct_answer": null,
+    "question_type": "MCQ_single",
+    "is_diagram_based": true
+  },
+  {
+    "question_number": "30",
+    "passage_id": 4,
+    "section": "DILR",
+    "module": "Data Interpretation",
+    "paragraph": "The line chart shows India's monthly exports and imports (USD Billion) throughout 2023.",
+    "question": "In how many months did India record a trade surplus (Exports > Imports) in 2023?",
+    "options": [
+      {
+        "label": "A",
+        "text": "2"
+      },
+      {
+        "label": "B",
+        "text": "3"
+      },
+      {
+        "label": "C",
+        "text": "4"
+      },
+      {
+        "label": "D",
+        "text": "5"
+      }
+    ],
+    "correct_answer": null,
+    "question_type": "MCQ_single",
+    "is_diagram_based": true
+  },
+  {
+    "question_number": "31",
+    "passage_id": 4,
+    "section": "DILR",
+    "module": "Data Interpretation",
+    "paragraph": "The line chart shows India's monthly exports and imports (USD Billion) throughout 2023.",
+    "question": "The trade deficit was highest (in absolute terms) in which month?",
+    "options": [
+      {
+        "label": "A",
+        "text": "January"
+      },
+      {
+        "label": "B",
+        "text": "February"
+      },
+      {
+        "label": "C",
+        "text": "July"
+      },
+      {
+        "label": "D",
+        "text": "December"
+      }
+    ],
+    "correct_answer": null,
+    "question_type": "MCQ_single",
+    "is_diagram_based": true
+  },
+  {
+    "question_number": "32",
+    "passage_id": 4,
+    "section": "DILR",
+    "module": "Data Interpretation",
+    "paragraph": "The line chart shows India's monthly exports and imports (USD Billion) throughout 2023.",
+    "question": "What was the approximate total trade deficit for the full year 2023 (USD Billion)?",
+    "options": [
+      {
+        "label": "A",
+        "text": "220"
+      },
+      {
+        "label": "B",
+        "text": "240"
+      },
+      {
+        "label": "C",
+        "text": "260"
+      },
+      {
+        "label": "D",
+        "text": "280"
+      }
+    ],
+    "correct_answer": null,
+    "question_type": "MCQ_single",
+    "is_diagram_based": true
+  },
+  {
+    "question_number": "33",
+    "passage_id": 4,
+    "section": "DILR",
+    "module": "Data Interpretation",
+    "paragraph": "The line chart shows India's monthly exports and imports (USD Billion) throughout 2023.",
+    "question": "By what percentage did exports grow from January to December 2023? (Approximate)",
+    "options": [
+      {
+        "label": "A",
+        "text": "55%"
+      },
+      {
+        "label": "B",
+        "text": "65%"
+      },
+      {
+        "label": "C",
+        "text": "75%"
+      },
+      {
+        "label": "D",
+        "text": "85%"
+      }
+    ],
+    "correct_answer": null,
+    "question_type": "MCQ_single",
+    "is_diagram_based": true
+  },
+  {
+    "question_number": "34",
+    "passage_id": 4,
+    "section": "DILR",
+    "module": "Data Interpretation",
+    "paragraph": "The line chart shows India's monthly exports and imports (USD Billion) throughout 2023.",
+    "question": "If imports grow by 10% in January 2024 over January 2023 and exports remain unchanged, what will be the trade deficit in January 2024 (USD Billion)?",
+    "options": [
+      {
+        "label": "A",
+        "text": "14.5"
+      },
+      {
+        "label": "B",
+        "text": "15.5"
+      },
+      {
+        "label": "C",
+        "text": "16.5"
+      },
+      {
+        "label": "D",
+        "text": "17.5"
+      }
+    ],
+    "correct_answer": null,
+    "question_type": "TITA",
+    "is_diagram_based": true
+  },
+  {
+    "question_number": "35",
+    "passage_id": 5,
+    "section": "DILR",
+    "module": "Data Interpretation",
+    "paragraph": "Pie charts show GDP composition (%) in 2018 and 2023. Total GDP: I180 Lakh Crore (2018) and I260 Lakh Crore (2023).",
+    "question": "What is the absolute increase in the Services sector's contribution to GDP from 2018 to 2023 (I Lakh Crore)?",
+    "options": [
+      {
+        "label": "A",
+        "text": "43.8"
+      },
+      {
+        "label": "B",
+        "text": "49.4"
+      },
+      {
+        "label": "C",
+        "text": "55.0"
+      },
+      {
+        "label": "D",
+        "text": "60.2"
+      }
+    ],
+    "correct_answer": null,
+    "question_type": "MCQ_single",
+    "is_diagram_based": true
+  },
+  {
+    "question_number": "36",
+    "passage_id": 5,
+    "section": "DILR",
+    "module": "Data Interpretation",
+    "paragraph": "Pie charts show GDP composition (%) in 2018 and 2023. Total GDP: I180 Lakh Crore (2018) and I260 Lakh Crore (2023).",
+    "question": "The Agriculture sector's absolute GDP contribution changed by approximately how much from 2018 to 2023?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Increased by I7.2 Lakh Crore"
+      },
+      {
+        "label": "B",
+        "text": "Decreased by I1.4 Lakh Crore"
+      },
+      {
+        "label": "C",
+        "text": "Increased by I0.8 Lakh Crore"
+      },
+      {
+        "label": "D",
+        "text": "Remained unchanged"
+      }
+    ],
+    "correct_answer": null,
+    "question_type": "MCQ_single",
+    "is_diagram_based": true
+  },
+  {
+    "question_number": "37",
+    "passage_id": 5,
+    "section": "DILR",
+    "module": "Data Interpretation",
+    "paragraph": "Pie charts show GDP composition (%) in 2018 and 2023. Total GDP: I180 Lakh Crore (2018) and I260 Lakh Crore (2023).",
+    "question": "Government Spending as a share of GDP increased by 1 percentage point from 2018 to 2023. By how much (I Lakh Crore) did absolute Government Spending change?",
+    "options": [
+      {
+        "label": "A",
+        "text": "33.8"
+      },
+      {
+        "label": "B",
+        "text": "38.6"
+      },
+      {
+        "label": "C",
+        "text": "51.4"
+      },
+      {
+        "label": "D",
+        "text": "55.6"
+      }
+    ],
+    "correct_answer": null,
+    "question_type": "MCQ_single",
+    "is_diagram_based": true
+  },
+  {
+    "question_number": "38",
+    "passage_id": 5,
+    "section": "DILR",
+    "module": "Data Interpretation",
+    "paragraph": "Pie charts show GDP composition (%) in 2018 and 2023. Total GDP: I180 Lakh Crore (2018) and I260 Lakh Crore (2023).",
+    "question": "Which sector showed the largest percentage-point increase in GDP share from 2018 to 2023?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Agriculture"
+      },
+      {
+        "label": "B",
+        "text": "Industry"
+      },
+      {
+        "label": "C",
+        "text": "Services"
+      },
+      {
+        "label": "D",
+        "text": "Government Spending"
+      }
+    ],
+    "correct_answer": null,
+    "question_type": "MCQ_single",
+    "is_diagram_based": true
+  },
+  {
+    "question_number": "39",
+    "passage_id": null,
+    "section": "DILR",
+    "module": "Logical Reasoning",
+    "paragraph": null,
+    "question": "Which of the following is a complete and valid schedule for Monday?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Bhavna, Chirag"
+      },
+      {
+        "label": "B",
+        "text": "Divya, Ekta"
+      },
+      {
+        "label": "C",
+        "text": "Farhan, Geeta"
+      },
+      {
+        "label": "D",
+        "text": "Aryan, Divya"
+      }
+    ],
+    "correct_answer": null,
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "40",
+    "passage_id": null,
+    "section": "DILR",
+    "module": "Logical Reasoning",
+    "paragraph": null,
+    "question": "If Divya is reviewed on Tuesday and Ekta is reviewed on Friday, which of the following MUST be true?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Bhavna is reviewed on Monday."
+      },
+      {
+        "label": "B",
+        "text": "Farhan is reviewed on Wednesday."
+      },
+      {
+        "label": "C",
+        "text": "Chirag is reviewed on Tuesday."
+      },
+      {
+        "label": "D",
+        "text": "Bhavna is reviewed on Thursday."
+      }
+    ],
+    "correct_answer": null,
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "41",
+    "passage_id": null,
+    "section": "DILR",
+    "module": "Logical Reasoning",
+    "paragraph": null,
+    "question": "How many distinct days (out of Monday–Friday) can Bhavna and Chirag's shared review day be?",
+    "options": [],
+    "correct_answer": null,
+    "question_type": "TITA",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "42",
+    "passage_id": null,
+    "section": "DILR",
+    "module": "Logical Reasoning",
+    "paragraph": null,
+    "question": "If Farhan is reviewed on the same day as Aryan, what is the maximum number of executives that can be scheduled on Friday?",
+    "options": [],
+    "correct_answer": null,
+    "question_type": "TITA",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "43",
+    "passage_id": null,
+    "section": "DILR",
+    "module": "Data Interpretation",
+    "paragraph": null,
+    "question": "What was the total revenue of RetailMax Ltd. in Q3 2023 (I Crore)?",
+    "options": [],
+    "correct_answer": null,
+    "question_type": "TITA",
+    "is_diagram_based": true
+  },
+  {
+    "question_number": "44",
+    "passage_id": null,
+    "section": "DILR",
+    "module": "Data Interpretation",
+    "paragraph": null,
+    "question": "How many cities have a GDP above I150 Thousand Crore AND an HDI above 0.73?",
+    "options": [],
+    "correct_answer": null,
+    "question_type": "TITA",
+    "is_diagram_based": true
+  },
+  {
+    "question_number": "45",
+    "passage_id": null,
+    "section": "QA",
+    "module": "Arithmetic",
+    "paragraph": null,
+    "question": "A train 400 m long running at 72 km/h crosses a bridge in 40 seconds. Length of the bridge (metres)?",
+    "options": [
+      {
+        "label": "A",
+        "text": "300"
+      },
+      {
+        "label": "B",
+        "text": "360"
+      },
+      {
+        "label": "C",
+        "text": "400"
+      },
+      {
+        "label": "D",
+        "text": "440"
+      }
+    ],
+    "correct_answer": "B",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "46",
+    "passage_id": null,
+    "section": "QA",
+    "module": "Arithmetic",
+    "paragraph": null,
+    "question": "In a class of 120 students, 60% passed Mathematics, 55% passed English, and 25% failed both. How many passed both subjects?",
+    "options": [
+      {
+        "label": "A",
+        "text": "42"
+      },
+      {
+        "label": "B",
+        "text": "48"
+      },
+      {
+        "label": "C",
+        "text": "54"
+      },
+      {
+        "label": "D",
+        "text": "60"
+      }
+    ],
+    "correct_answer": "B",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "47",
+    "passage_id": null,
+    "section": "QA",
+    "module": "Arithmetic",
+    "paragraph": null,
+    "question": "I12,000 is invested partly at 8% p.a. and partly at 12% p.a. simple interest. After 2 years total interest = I2,400. How much was invested at 12%?",
+    "options": [
+      {
+        "label": "A",
+        "text": "I3,000"
+      },
+      {
+        "label": "B",
+        "text": "I4,000"
+      },
+      {
+        "label": "C",
+        "text": "I5,000"
+      },
+      {
+        "label": "D",
+        "text": "I6,000"
+      }
+    ],
+    "correct_answer": "B",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "48",
+    "passage_id": null,
+    "section": "QA",
+    "module": "Arithmetic",
+    "paragraph": null,
+    "question": "How many three-digit numbers are divisible by 7 but not by 14?",
+    "options": [
+      {
+        "label": "A",
+        "text": "45"
+      },
+      {
+        "label": "B",
+        "text": "64"
+      },
+      {
+        "label": "C",
+        "text": "65"
+      },
+      {
+        "label": "D",
+        "text": "128"
+      }
+    ],
+    "correct_answer": "B",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "49",
+    "passage_id": null,
+    "section": "QA",
+    "module": "Arithmetic",
+    "paragraph": null,
+    "question": "The unit digit of 7105 + 3105 + 11105 is:",
+    "options": [
+      {
+        "label": "A",
+        "text": "0"
+      },
+      {
+        "label": "B",
+        "text": "1"
+      },
+      {
+        "label": "C",
+        "text": "3"
+      },
+      {
+        "label": "D",
+        "text": "9"
+      }
+    ],
+    "correct_answer": "B",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "50",
+    "passage_id": null,
+    "section": "QA",
+    "module": "Arithmetic",
+    "paragraph": null,
+    "question": "If log2(log3(log2 x)) = 1, then x equals:",
+    "options": [
+      {
+        "label": "A",
+        "text": "512"
+      },
+      {
+        "label": "B",
+        "text": "29"
+      },
+      {
+        "label": "C",
+        "text": "2512"
+      },
+      {
+        "label": "D",
+        "text": "38"
+      }
+    ],
+    "correct_answer": "B",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "51",
+    "passage_id": null,
+    "section": "QA",
+    "module": "Algebra",
+    "paragraph": null,
+    "question": "If α and β are roots of 2x2 − 5x + k = 0 and α2 + β2 = 37/4, what is the value of k?",
+    "options": [
+      {
+        "label": "A",
+        "text": "−3"
+      },
+      {
+        "label": "B",
+        "text": "1"
+      },
+      {
+        "label": "C",
+        "text": "2"
+      },
+      {
+        "label": "D",
+        "text": "3"
+      }
+    ],
+    "correct_answer": "B",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "52",
+    "passage_id": null,
+    "section": "QA",
+    "module": "Algebra",
+    "paragraph": null,
+    "question": "For real x, the minimum value of f(x) = |x − 3| + |x + 4| + |x − 7| is:",
+    "options": [
+      {
+        "label": "A",
+        "text": "10"
+      },
+      {
+        "label": "B",
+        "text": "11"
+      },
+      {
+        "label": "C",
+        "text": "14"
+      },
+      {
+        "label": "D",
+        "text": "17"
+      }
+    ],
+    "correct_answer": "B",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "53",
+    "passage_id": null,
+    "section": "QA",
+    "module": "Algebra",
+    "paragraph": null,
+    "question": "The number of integer solutions to |2x − 3| < 7 is:",
+    "options": [
+      {
+        "label": "A",
+        "text": "5"
+      },
+      {
+        "label": "B",
+        "text": "6"
+      },
+      {
+        "label": "C",
+        "text": "7"
+      },
+      {
+        "label": "D",
+        "text": "8"
+      }
+    ],
+    "correct_answer": "B",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "54",
+    "passage_id": null,
+    "section": "QA",
+    "module": "Algebra",
+    "paragraph": null,
+    "question": "If f(x) = (x + 1)/(x − 1) for x ≠ 1, then f(f(f(x))) equals:",
+    "options": [
+      {
+        "label": "A",
+        "text": "x"
+      },
+      {
+        "label": "B",
+        "text": "1/x"
+      },
+      {
+        "label": "C",
+        "text": "(x+1)/(x−1)"
+      },
+      {
+        "label": "D",
+        "text": "(x−1)/(x+1)"
+      }
+    ],
+    "correct_answer": "B",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "55",
+    "passage_id": null,
+    "section": "QA",
+    "module": "Algebra",
+    "paragraph": null,
+    "question": "For how many integer values of n is (n2 − 9)/(n − 3) an integer?",
+    "options": [
+      {
+        "label": "A",
+        "text": "All integers except n = 3"
+      },
+      {
+        "label": "B",
+        "text": "All integers"
+      },
+      {
+        "label": "C",
+        "text": "Only n = 0, ±1, ±2"
+      },
+      {
+        "label": "D",
+        "text": "No integer values"
+      }
+    ],
+    "correct_answer": "B",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "56",
+    "passage_id": null,
+    "section": "QA",
+    "module": "Geometry",
+    "paragraph": null,
+    "question": "A right circular cone has base radius r and height h. A sphere of maximum radius is placed inside touching the base. Radius of the sphere:",
+    "options": [
+      {
+        "label": "A",
+        "text": "rh / (r + √(r²+h²))"
+      },
+      {
+        "label": "B",
+        "text": "rh / √(r²+h²)"
+      },
+      {
+        "label": "C",
+        "text": "r²h / (r² + h²)"
+      },
+      {
+        "label": "D",
+        "text": "rh / (2r + h)"
+      }
+    ],
+    "correct_answer": "B",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "57",
+    "passage_id": null,
+    "section": "QA",
+    "module": "Geometry",
+    "paragraph": null,
+    "question": "Two circles of radius 6 cm and 4 cm are externally tangent. Length of their direct common tangent (cm):",
+    "options": [
+      {
+        "label": "A",
+        "text": "4√6"
+      },
+      {
+        "label": "B",
+        "text": "6√3"
+      },
+      {
+        "label": "C",
+        "text": "2√48"
+      },
+      {
+        "label": "D",
+        "text": "√80"
+      }
+    ],
+    "correct_answer": "B",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "58",
+    "passage_id": null,
+    "section": "QA",
+    "module": "Geometry",
+    "paragraph": null,
+    "question": "The diagonals of a rhombus are in the ratio 3:4. Perimeter = 40 cm. Area (cm²):",
+    "options": [
+      {
+        "label": "A",
+        "text": "48"
+      },
+      {
+        "label": "B",
+        "text": "64"
+      },
+      {
+        "label": "C",
+        "text": "75"
+      },
+      {
+        "label": "D",
+        "text": "96"
+      }
+    ],
+    "correct_answer": "B",
+    "question_type": "MCQ_single",
+    "is_diagram_based": false
+  },
+  {
+    "question_number": "59",
+    "passage_id": null,
+    "section": "QA",
+    "module": "Combinatorics",
+    "paragraph": null,
+    "question": "In how many ways can 6 people be seated around a circular table such that two specific people A and B are never adjacent?",
+    "options": [],
+    "correct_answer": null,
+    "question_type": "TITA",
+    "is_diagram_based": true
+  },
+  {
+    "question_number": "60",
+    "passage_id": null,
+    "section": "QA",
+    "module": "Combinatorics",
+    "paragraph": null,
+    "question": "A bag has 4 red, 5 blue, and 6 green balls. Three drawn without replacement. P(all three different colours) = p/q in lowest terms. Enter (p + q).",
+    "options": [],
+    "correct_answer": null,
+    "question_type": "TITA",
+    "is_diagram_based": true
+  },
+  {
+    "question_number": "61",
+    "passage_id": null,
+    "section": "QA",
+    "module": "Combinatorics",
+    "paragraph": null,
+    "question": "Sum of first n terms of an AP = 5n² + 3n. What is the 15th term?",
+    "options": [],
+    "correct_answer": null,
+    "question_type": "TITA",
+    "is_diagram_based": true
+  },
+  {
+    "question_number": "62",
+    "passage_id": null,
+    "section": "QA",
+    "module": "Combinatorics",
+    "paragraph": null,
+    "question": "A shopkeeper marks goods 40% above CP and gives successive discounts of 15% and 10%. Net profit or loss %? (Enter positive for profit, negative for loss.)",
+    "options": [],
+    "correct_answer": null,
+    "question_type": "TITA",
+    "is_diagram_based": true
+  },
+  {
+    "question_number": "63",
+    "passage_id": null,
+    "section": "QA",
+    "module": "Combinatorics",
+    "paragraph": null,
+    "question": "5-digit numbers are formed using digits 1, 1, 2, 2, 3. How many such distinct numbers are divisible by 4?",
+    "options": [],
+    "correct_answer": null,
+    "question_type": "TITA",
+    "is_diagram_based": true
+  },
+  {
+    "question_number": "64",
+    "passage_id": null,
+    "section": "QA",
+    "module": "Combinatorics",
+    "paragraph": null,
+    "question": "A, B, C can complete work in 12, 18, 24 days respectively. A starts; on alternate days B and C join (B on day 2, C on day 3, B on day 4 …). In how many days is work completed?",
+    "options": [],
+    "correct_answer": null,
+    "question_type": "TITA",
+    "is_diagram_based": true
+  },
+  {
+    "question_number": "65",
+    "passage_id": null,
+    "section": "QA",
+    "module": "Combinatorics",
+    "paragraph": null,
+    "question": "Find the sum of all two-digit numbers that leave a remainder of 3 when divided by 7.",
+    "options": [],
+    "correct_answer": null,
+    "question_type": "TITA",
+    "is_diagram_based": true
+  },
+  {
+    "question_number": "66",
+    "passage_id": null,
+    "section": "QA",
+    "module": "Combinatorics",
+    "paragraph": null,
+    "question": "A rectangular pool (30 m × 20 m) is surrounded by a path of uniform width w. Area of the path alone = 216 m². Find w (metres).",
+    "options": [],
+    "correct_answer": null,
+    "question_type": "TITA",
+    "is_diagram_based": true
+  }
+]

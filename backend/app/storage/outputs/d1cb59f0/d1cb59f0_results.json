@@ -1,0 +1,1117 @@
+{
+  "file_id": "d1cb59f0",
+  "total_pages": 15,
+  "total_questions": 66,
+  "total_visuals": 19,
+  "visuals": [
+    {
+      "asset_id": "d1cb59f0_page7_visual1",
+      "page_number": 7,
+      "asset_type": "table",
+      "image_path": "/outputs/d1cb59f0/d1cb59f0_page7_visual1.png",
+      "set_title": "Q25–Q44 | 40 Minutes | MCQ: Q25–Q40 | TITA: Q41–Q44",
+      "question_range": {
+        "start": 25,
+        "end": 44
+      },
+      "primary_question_number": "25",
+      "used_by_questions": [
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44"
+      ],
+      "instruction_text": "Q25–Q44 | 40 Minutes | MCQ: Q25–Q40 | TITA: Q41–Q44",
+      "mapping_reason": "Set-based mapping from Q25–Q44",
+      "confidence": 0.93,
+      "metadata": {
+        "detected_type": "table",
+        "possible_subject": "DILR",
+        "possible_topic": "Data Interpretation",
+        "contains": [
+          "rows",
+          "columns",
+          "cells"
+        ],
+        "labels_detected": [
+          "3 3000 2800 2700 2600",
+          "6400",
+          "Q25",
+          "MCQ",
+          "TITA",
+          "mm FY 2022",
+          "thPlus EduVision",
+          "d FY 2023",
+          "2000 1900",
+          "LOGICAL REASONING",
+          "Crore",
+          "7000 mm FY 2023",
+          "DILR",
+          "Lo",
+          "g s100",
+          "The grouped bar chart shows the",
+          "g 4000 ss00",
+          "DI SET 1",
+          "SECTION II",
+          "of five companies in FY 2022 an"
+        ],
+        "text_inside_image": "SECTION II: DATA INTERPRETATION & LOGICAL REASONING (DILR)\nQ25-044 | 40 Minutes | MCQ: Q25-Q40 | TITA: Q41-Q44\nDI SET 1 — Revenue Comparison (Q25—Q29)\nThe grouped bar chart shows the revenue (@™ Crore) of five companies in FY 2022 and FY 2023.\n8000 Revenue Comparison: FY 2022 vs FY 2023\nmm FY 2022\n7",
+        "question_dependency": "required_to_solve",
+        "complexity_level": "high",
+        "confidence": 0.95
+      }
+    },
+    {
+      "asset_id": "d1cb59f0_page8_visual1",
+      "page_number": 8,
+      "asset_type": "table",
+      "image_path": "/outputs/d1cb59f0/d1cb59f0_page8_visual1.png",
+      "set_title": "Q25–Q44 | 40 Minutes | MCQ: Q25–Q40 | TITA: Q41–Q44",
+      "question_range": {
+        "start": 25,
+        "end": 44
+      },
+      "primary_question_number": "25",
+      "used_by_questions": [
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44"
+      ],
+      "instruction_text": "Q25–Q44 | 40 Minutes | MCQ: Q25–Q40 | TITA: Q41–Q44",
+      "mapping_reason": "Set-based mapping from Q25–Q44",
+      "confidence": 0.93,
+      "metadata": {
+        "detected_type": "table",
+        "possible_subject": null,
+        "possible_topic": null,
+        "contains": [
+          "rows",
+          "columns",
+          "cells"
+        ],
+        "labels_detected": [
+          "oes iin 7",
+          "DI SET 2",
+          "Surplus",
+          "Deficit",
+          "India",
+          "7 a ae",
+          "8 5",
+          "s monthly exports and imports",
+          "180",
+          "ay",
+          "Q re",
+          "115",
+          "throughout 2023",
+          "110",
+          "s Trade Balance - 2023",
+          "Q30-Q34",
+          "a ea -",
+          "Jan Feb Mar Apr May",
+          "120",
+          "Imports"
+        ],
+        "text_inside_image": "(B) 110%\n(C) 115%\n(D) 120%\nDI SET 2 — India's Trade Balance (Q30-Q34)\nThe line chart shows India's monthly exports and imports (USD Billion) throughout 2023.\nIndia's Trade Balance - 2023 (USD Billion)\n© Exports ($8)\n200 =“ Imports ($B)\nSurplus\nDeficit\n180\n8 5 /\n= oes iin 7\na ea -. ¢ .\n9 160 = ay “\nQ",
+        "question_dependency": "required_to_solve",
+        "complexity_level": "high",
+        "confidence": 0.95
+      }
+    },
+    {
+      "asset_id": "d1cb59f0_page10_visual1",
+      "page_number": 10,
+      "asset_type": "table",
+      "image_path": "/outputs/d1cb59f0/d1cb59f0_page10_visual1.png",
+      "set_title": "DI SET 3 — GDP Composition  (Q35–Q38)",
+      "question_range": {
+        "start": 35,
+        "end": 38
+      },
+      "primary_question_number": "35",
+      "used_by_questions": [
+        "35",
+        "36",
+        "37",
+        "38"
+      ],
+      "instruction_text": "DI SET 3 — GDP Composition  (Q35–Q38)",
+      "mapping_reason": "Set-based mapping from Q35–Q38",
+      "confidence": 0.93,
+      "metadata": {
+        "detected_type": "table",
+        "possible_subject": "DILR",
+        "possible_topic": "Data Interpretation",
+        "contains": [
+          "rows",
+          "columns",
+          "cells"
+        ],
+        "labels_detected": [
+          "GDP Composition 2018 GDP Compos",
+          "ition 2023",
+          "13",
+          "Govt Spending Govt Spending",
+          "DI SET 3",
+          "Q35",
+          "Services",
+          "Agriculture Agriculture",
+          "GDP Composition",
+          "Q38",
+          "Others Others",
+          "Industry"
+        ],
+        "text_inside_image": "DI SET 3 — GDP Composition (Q35—Q38)\nGDP Composition 2018 GDP Composition 2023\nOthers Others\nAgriculture Agriculture\nGovt Spending Govt Spending\n2% 13%\nIndustry\nIndustry\nServices\nServices",
+        "question_dependency": "required_to_solve",
+        "complexity_level": "high",
+        "confidence": 0.95
+      }
+    },
+    {
+      "asset_id": "d1cb59f0_page10_visual2",
+      "page_number": 10,
+      "asset_type": "table",
+      "image_path": "/outputs/d1cb59f0/d1cb59f0_page10_visual2.png",
+      "set_title": "DI SET 3 — GDP Composition  (Q35–Q38)",
+      "question_range": {
+        "start": 35,
+        "end": 38
+      },
+      "primary_question_number": "35",
+      "used_by_questions": [
+        "35",
+        "36",
+        "37",
+        "38"
+      ],
+      "instruction_text": "DI SET 3 — GDP Composition  (Q35–Q38)",
+      "mapping_reason": "Set-based mapping from Q35–Q38",
+      "confidence": 0.93,
+      "metadata": {
+        "detected_type": "table",
+        "possible_subject": "DILR",
+        "possible_topic": "Data Interpretation",
+        "contains": [
+          "rows",
+          "columns",
+          "cells"
+        ],
+        "labels_detected": [
+          "Government Spending",
+          "percentage-point increase in GD",
+          "P share from 2018 to 2023",
+          "Services",
+          "Which sector showed the largest",
+          "Q38",
+          "Industry",
+          "Agriculture"
+        ],
+        "text_inside_image": "Q38. Which sector showed the largest percentage-point increase in GDP share from 2018 to 2023?\n(A) Agriculture\n(B) Industry\n(C) Services\n(D) Government Spending",
+        "question_dependency": "required_to_solve",
+        "complexity_level": "high",
+        "confidence": 0.95
+      }
+    },
+    {
+      "asset_id": "d1cb59f0_page10_visual3",
+      "page_number": 10,
+      "asset_type": "table",
+      "image_path": "/outputs/d1cb59f0/d1cb59f0_page10_visual3.png",
+      "set_title": "DI SET 3 — GDP Composition  (Q35–Q38)",
+      "question_range": {
+        "start": 35,
+        "end": 38
+      },
+      "primary_question_number": "35",
+      "used_by_questions": [
+        "35",
+        "36",
+        "37",
+        "38"
+      ],
+      "instruction_text": "DI SET 3 — GDP Composition  (Q35–Q38)",
+      "mapping_reason": "Set-based mapping from Q35–Q38",
+      "confidence": 0.93,
+      "metadata": {
+        "detected_type": "table",
+        "possible_subject": "DILR",
+        "possible_topic": "Data Interpretation",
+        "contains": [
+          "rows",
+          "columns",
+          "cells"
+        ],
+        "labels_detected": [
+          "13",
+          "Services",
+          "43",
+          "umers",
+          "Govt Spen",
+          "Agriculture"
+        ],
+        "text_inside_image": "umers\nAgriculture\nGovt Spen\n13%\ny\n43%\nServices",
+        "question_dependency": "required_to_solve",
+        "complexity_level": "high",
+        "confidence": 0.95
+      }
+    },
+    {
+      "asset_id": "d1cb59f0_page10_visual4",
+      "page_number": 10,
+      "asset_type": "table",
+      "image_path": "/outputs/d1cb59f0/d1cb59f0_page10_visual4.png",
+      "set_title": "DI SET 3 — GDP Composition  (Q35–Q38)",
+      "question_range": {
+        "start": 35,
+        "end": 38
+      },
+      "primary_question_number": "35",
+      "used_by_questions": [
+        "35",
+        "36",
+        "37",
+        "38"
+      ],
+      "instruction_text": "DI SET 3 — GDP Composition  (Q35–Q38)",
+      "mapping_reason": "Set-based mapping from Q35–Q38",
+      "confidence": 0.93,
+      "metadata": {
+        "detected_type": "table",
+        "possible_subject": "DILR",
+        "possible_topic": "Data Interpretation",
+        "contains": [
+          "rows",
+          "columns",
+          "cells"
+        ],
+        "labels_detected": [
+          "Oners",
+          "Service",
+          "Govt Sper",
+          "ry 38",
+          "Agriculture"
+        ],
+        "text_inside_image": "Oners\nAgriculture\nGovt Sper\n2%\nry 38%\nService",
+        "question_dependency": "required_to_solve",
+        "complexity_level": "high",
+        "confidence": 0.95
+      }
+    },
+    {
+      "asset_id": "d1cb59f0_page11_visual1",
+      "page_number": 11,
+      "asset_type": "table",
+      "image_path": "/outputs/d1cb59f0/d1cb59f0_page11_visual1.png",
+      "set_title": "DI SET 3 — GDP Composition  (Q35–Q38)",
+      "question_range": {
+        "start": 35,
+        "end": 38
+      },
+      "primary_question_number": "35",
+      "used_by_questions": [
+        "35",
+        "36",
+        "37",
+        "38"
+      ],
+      "instruction_text": "DI SET 3 — GDP Composition  (Q35–Q38)",
+      "mapping_reason": "Set-based mapping from Q35–Q38",
+      "confidence": 0.93,
+      "metadata": {
+        "detected_type": "table",
+        "possible_subject": "DILR",
+        "possible_topic": "Data Interpretation",
+        "contains": [
+          "rows",
+          "columns",
+          "cells"
+        ],
+        "labels_detected": [
+          "Q1 2024",
+          "Qi 2023 Q2 2023 Q3 2023 Q4 2023",
+          "te",
+          "400",
+          "es offline",
+          "200",
+          "1000",
+          "mm Online",
+          "ro",
+          "9 600",
+          "Quarterly Sales Breakdown - Ret",
+          "ailMax Ltd",
+          "800",
+          "Mm Export"
+        ],
+        "text_inside_image": "Quarterly Sales Breakdown - RetailMax Ltd.\nmm Online\n1000 + es offline\nMm Export\n800\n2\n2\n9 600\nte\nro\na\n& 400\n200\n0\nQi 2023 Q2 2023 Q3 2023 Q4 2023 Q1 2024",
+        "question_dependency": "required_to_solve",
+        "complexity_level": "high",
+        "confidence": 0.95
+      }
+    },
+    {
+      "asset_id": "d1cb59f0_page11_visual2",
+      "page_number": 11,
+      "asset_type": "pie_chart",
+      "image_path": "/outputs/d1cb59f0/d1cb59f0_page11_visual2.png",
+      "set_title": "DI SET 3 — GDP Composition  (Q35–Q38)",
+      "question_range": {
+        "start": 35,
+        "end": 38
+      },
+      "primary_question_number": "35",
+      "used_by_questions": [
+        "35",
+        "36",
+        "37",
+        "38"
+      ],
+      "instruction_text": "DI SET 3 — GDP Composition  (Q35–Q38)",
+      "mapping_reason": "Set-based mapping from Q35–Q38",
+      "confidence": 0.93,
+      "metadata": {
+        "detected_type": "pie_chart",
+        "possible_subject": "DILR",
+        "possible_topic": "Data Interpretation",
+        "contains": [
+          "slices",
+          "labels",
+          "percentages"
+        ],
+        "labels_detected": [
+          "Bhavna is reviewed on M",
+          "Q42",
+          "Type In The Answer",
+          "Chirag is reviewed on Tu",
+          "Farhan is reviewed on We",
+          "TITA",
+          "Bhavna is reviewed on Tt",
+          "How many distinct days",
+          "DILR",
+          "Q41-Q44",
+          "Q41",
+          "If Farhan is reviewed on 1",
+          "true"
+        ],
+        "text_inside_image": "true?\n(A) Bhavna is reviewed on M\n(B) Farhan is reviewed on We\n(C) Chirag is reviewed on Tu\n(D) Bhavna is reviewed on Tt\n\nTITA — DILR (Q41-Q44)\n\nQ41. How many distinct days |\n\n[ TITA — Type In The Answer ]\n\nQ42. If Farhan is reviewed on 1",
+        "question_dependency": "required_to_solve",
+        "complexity_level": "high",
+        "confidence": 0.8
+      }
+    },
+    {
+      "asset_id": "d1cb59f0_page12_visual1",
+      "page_number": 12,
+      "asset_type": "pie_chart",
+      "image_path": "/outputs/d1cb59f0/d1cb59f0_page12_visual1.png",
+      "set_title": "TITA — DILR (Q41–Q44)",
+      "question_range": {
+        "start": 41,
+        "end": 44
+      },
+      "primary_question_number": "41",
+      "used_by_questions": [
+        "41",
+        "42",
+        "43",
+        "44"
+      ],
+      "instruction_text": "TITA — DILR (Q41–Q44)",
+      "mapping_reason": "Set-based mapping from Q41–Q44",
+      "confidence": 0.93,
+      "metadata": {
+        "detected_type": "pie_chart",
+        "possible_subject": "DILR",
+        "possible_topic": "Data Interpretation",
+        "contains": [
+          "slices",
+          "labels",
+          "percentages"
+        ],
+        "labels_detected": [
+          "population in millions",
+          "GDP vs HDI - Top 10 Indian Citi",
+          "GDP",
+          "fay eo",
+          "78",
+          "100 150 200 250 300",
+          "eo",
+          "72 medabad",
+          "pngalore",
+          "bubble size",
+          "74 i",
+          "e Gas",
+          "70",
+          "Thousand Crore",
+          "76 4 i",
+          "es",
+          "68 qn"
+        ],
+        "text_inside_image": "GDP vs HDI - Top 10 Indian Cities (bubble size = population in millions)\npngalore\n0.78\nt\n0.76 4 i\neo\n0.74 i\nfay eo ¢\n=\n0.72 medabad\ne Gas\n0.70\n0.68 qn\ne”\n100 150 200 250 300\nGDP (% Thousand Crore)",
+        "question_dependency": "required_to_solve",
+        "complexity_level": "high",
+        "confidence": 0.8
+      }
+    },
+    {
+      "asset_id": "d1cb59f0_page1_visual1",
+      "page_number": 1,
+      "asset_type": "table",
+      "image_path": "/outputs/d1cb59f0/d1cb59f0_page1_visual1.png",
+      "set_title": "Q1–Q24 | 40 Minutes | MCQ: Q1–Q21 | TITA: Q22–Q24",
+      "question_range": {
+        "start": 1,
+        "end": 24
+      },
+      "primary_question_number": "1",
+      "used_by_questions": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24"
+      ],
+      "instruction_text": "Q1–Q24 | 40 Minutes | MCQ: Q1–Q21 | TITA: Q22–Q24",
+      "mapping_reason": "Set-based mapping from Q1–Q24",
+      "confidence": 0.93,
+      "metadata": {
+        "detected_type": "table",
+        "possible_subject": "Verbal",
+        "possible_topic": "Reading Comprehension",
+        "contains": [
+          "rows",
+          "columns",
+          "cells"
+        ],
+        "labels_detected": [
+          "roponents argue is",
+          "VARC",
+          "SECTION I",
+          "Reading Comprehension",
+          "VERBAL ABILITY",
+          "READING COMPREHENSION",
+          "The concept of degrowth has re-",
+          "Q6",
+          "urse with a ferocity that its p",
+          "Passage 1",
+          "Q1",
+          "es",
+          "entered mainstream policy disco"
+        ],
+        "text_inside_image": "SECTION I: VERBAL ABILITY & READING COMPREHENSION (VARC)\n\nReading Comprehension — Passage 1 (Q1—Q6)\nThe concept of degrowth has re-entered mainstream policy discourse with a ferocity that its proponents argue is\nes",
+        "question_dependency": "required_to_solve",
+        "complexity_level": "high",
+        "confidence": 0.95
+      }
+    },
+    {
+      "asset_id": "d1cb59f0_page2_visual1",
+      "page_number": 2,
+      "asset_type": "table",
+      "image_path": "/outputs/d1cb59f0/d1cb59f0_page2_visual1.png",
+      "set_title": "Q1–Q24 | 40 Minutes | MCQ: Q1–Q21 | TITA: Q22–Q24",
+      "question_range": {
+        "start": 1,
+        "end": 24
+      },
+      "primary_question_number": "1",
+      "used_by_questions": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24"
+      ],
+      "instruction_text": "Q1–Q24 | 40 Minutes | MCQ: Q1–Q21 | TITA: Q22–Q24",
+      "mapping_reason": "Set-based mapping from Q1–Q24",
+      "confidence": 0.93,
+      "metadata": {
+        "detected_type": "table",
+        "possible_subject": "DILR",
+        "possible_topic": "Data Interpretation",
+        "contains": [
+          "rows",
+          "columns",
+          "cells"
+        ],
+        "labels_detected": [
+          "The passage implies that a conv",
+          "l periods of GDP contraction im",
+          "e-scale",
+          "prove ecological indicators",
+          "acausal demonstration of a larg",
+          "hard problem",
+          "the",
+          "wth would require",
+          "non-coerced implementation that",
+          "In the philosophy of mind",
+          "Q6",
+          "proof that the Hicksian framewo",
+          "incing empirical case for degro",
+          "as David Chalmers coined it",
+          "across at least three other sub",
+          "substitutable",
+          "en when natural capital is trea",
+          "distinguishes",
+          "rk is logically inconsistent ev",
+          "conditions"
+        ],
+        "text_inside_image": "Q6. The passage implies that a convincing empirical case for degrowth would require:\n\n(A) historical data showing that all periods of GDP contraction improve ecological indicators.\n(B) acausal demonstration of a large-scale, non-coerced implementation that did not depend on crisis\nconditions.\n(C) re",
+        "question_dependency": "required_to_solve",
+        "complexity_level": "high",
+        "confidence": 0.95
+      }
+    },
+    {
+      "asset_id": "d1cb59f0_page4_visual1",
+      "page_number": 4,
+      "asset_type": "pie_chart",
+      "image_path": "/outputs/d1cb59f0/d1cb59f0_page4_visual1.png",
+      "set_title": "Verbal Ability  (Q12–Q21)",
+      "question_range": {
+        "start": 12,
+        "end": 21
+      },
+      "primary_question_number": "12",
+      "used_by_questions": [
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21"
+      ],
+      "instruction_text": "Verbal Ability  (Q12–Q21)",
+      "mapping_reason": "Set-based mapping from Q12–Q21",
+      "confidence": 0.93,
+      "metadata": {
+        "detected_type": "pie_chart",
+        "possible_subject": null,
+        "possible_topic": null,
+        "contains": [
+          "slices",
+          "labels",
+          "percentages"
+        ],
+        "labels_detected": [
+          "addressing secular stagnation",
+          "policy from political cycles",
+          "Central banks should therefore",
+          "Critical Reasoning",
+          "The lesson is not that central",
+          "Q14",
+          "ncial",
+          "Which of the following most wv",
+          "Quantitative easing has conclu",
+          "accru",
+          "include distributional and fina",
+          "Q16",
+          "technocratic insulation",
+          "by inflating asset prices that",
+          "The independence of central b",
+          "macroprudential regulators"
+        ],
+        "text_inside_image": "by inflating asset prices that accru\n(A) The independence of central b\npolicy from political cycles.\n(B) The lesson is not that central b\ninclude distributional and financial\ntechnocratic insulation.\n(C) Quantitative easing has conclu\naddressing secular stagnation.\n(D) Central banks should therefore",
+        "question_dependency": "required_to_solve",
+        "complexity_level": "high",
+        "confidence": 0.8
+      }
+    },
+    {
+      "asset_id": "d1cb59f0_page5_visual1",
+      "page_number": 5,
+      "asset_type": "pie_chart",
+      "image_path": "/outputs/d1cb59f0/d1cb59f0_page5_visual1.png",
+      "set_title": "Verbal Ability  (Q12–Q21)",
+      "question_range": {
+        "start": 12,
+        "end": 21
+      },
+      "primary_question_number": "12",
+      "used_by_questions": [
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21"
+      ],
+      "instruction_text": "Verbal Ability  (Q12–Q21)",
+      "mapping_reason": "Set-based mapping from Q12–Q21",
+      "confidence": 0.93,
+      "metadata": {
+        "detected_type": "pie_chart",
+        "possible_subject": null,
+        "possible_topic": null,
+        "contains": [
+          "slices",
+          "labels",
+          "percentages"
+        ],
+        "labels_detected": [
+          "enervate",
+          "weaken or drain of vitality",
+          "TITA",
+          "to raise an obvious and im",
+          "the",
+          "Q19",
+          "Which sentence uses a d",
+          "mos",
+          "Q22",
+          "invigorate with nervous en",
+          "Q21",
+          "Q20",
+          "Being as",
+          "Baffled by the results",
+          "Q22-Q24",
+          "to assume the conclusion",
+          "Verbal",
+          "Five sentences form a cat",
+          "the taxi drive",
+          "to avoid answering a diffic"
+        ],
+        "text_inside_image": "consolidation.”\n(A) Since\n(B) Being as\n(C) Due to the fact that\n(D) Owing to\nQ19. Which sentence uses a dé\n(A) Running late, the taxi drive\n(B) Having reviewed the finan\n(C) Tired after the long flight, :\n(D) Baffled by the results, the\nQ20. The word \"enervate\" mos\n(A) invigorate with nervous en\n(B)",
+        "question_dependency": "required_to_solve",
+        "complexity_level": "high",
+        "confidence": 0.8
+      }
+    },
+    {
+      "asset_id": "d1cb59f0_page5_visual2",
+      "page_number": 5,
+      "asset_type": "pie_chart",
+      "image_path": "/outputs/d1cb59f0/d1cb59f0_page5_visual2.png",
+      "set_title": "Verbal Ability  (Q12–Q21)",
+      "question_range": {
+        "start": 12,
+        "end": 21
+      },
+      "primary_question_number": "12",
+      "used_by_questions": [
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21"
+      ],
+      "instruction_text": "Verbal Ability  (Q12–Q21)",
+      "mapping_reason": "Set-based mapping from Q12–Q21",
+      "confidence": 0.93,
+      "metadata": {
+        "detected_type": "pie_chart",
+        "possible_subject": null,
+        "possible_topic": null,
+        "contains": [
+          "slices",
+          "labels",
+          "percentages"
+        ],
+        "labels_detected": [
+          "r the RBI governor were p",
+          "nipulated by police depart",
+          "Q18",
+          "policing",
+          "expectations have becom",
+          "Identify the grammatically inco",
+          "Q17",
+          "portionate share of violent",
+          "crime",
+          "rime rates hire more officers",
+          "Neither the finance minister no",
+          "Police officers commit a dispro",
+          "the bill be tabled for ft",
+          "cause both variables are",
+          "Violent crime statistics are ma",
+          "Error Identification",
+          "Choose the option that best rep",
+          "The relationship is spurious be",
+          "not vice versa",
+          "of proof in this litigation"
+        ],
+        "text_inside_image": "crime. Which best resolves this?\n(A) Police officers commit a disproportionate share of violent\n(B) Cities with historically high crime rates hire more officers\npolicing, not vice versa.\n(C) Violent crime statistics are manipulated by police depart:\n(D) The relationship is spurious because both vari",
+        "question_dependency": "required_to_solve",
+        "complexity_level": "high",
+        "confidence": 0.8
+      }
+    },
+    {
+      "asset_id": "d1cb59f0_page13_visual1",
+      "page_number": 13,
+      "asset_type": "table",
+      "image_path": "/outputs/d1cb59f0/d1cb59f0_page13_visual1.png",
+      "set_title": "Q45–Q66 | 40 Minutes | MCQ: Q45–Q58 | TITA: Q59–Q66",
+      "question_range": {
+        "start": 45,
+        "end": 66
+      },
+      "primary_question_number": "45",
+      "used_by_questions": [
+        "45",
+        "46",
+        "47",
+        "48",
+        "49",
+        "50",
+        "51",
+        "52",
+        "53",
+        "54",
+        "55",
+        "56",
+        "57",
+        "58",
+        "59",
+        "60",
+        "61",
+        "62",
+        "63",
+        "64",
+        "65",
+        "66"
+      ],
+      "instruction_text": "Q45–Q66 | 40 Minutes | MCQ: Q45–Q58 | TITA: Q59–Q66",
+      "mapping_reason": "Set-based mapping from Q45–Q66",
+      "confidence": 0.93,
+      "metadata": {
+        "detected_type": "table",
+        "possible_subject": null,
+        "possible_topic": null,
+        "contains": [
+          "rows",
+          "columns",
+          "cells"
+        ],
+        "labels_detected": [
+          "Number Theory",
+          "Q45",
+          "Length of the bridge",
+          "h crosses a bridge in 40 second",
+          "SECTION Ill",
+          "Q45-Q50",
+          "2 km",
+          "QUANTITATIVE ABILITY",
+          "Arithmetic",
+          "A train 400 m long running at 7",
+          "QA"
+        ],
+        "text_inside_image": "SECTION Ill: QUANTITATIVE ABILITY (QA)\nArithmetic & Number Theory (Q45-Q50)\nQ45. A train 400 m long running at 72 km/h crosses a bridge in 40 seconds. Length of the bridge",
+        "question_dependency": "required_to_solve",
+        "complexity_level": "high",
+        "confidence": 0.95
+      }
+    },
+    {
+      "asset_id": "d1cb59f0_page13_visual2",
+      "page_number": 13,
+      "asset_type": "pie_chart",
+      "image_path": "/outputs/d1cb59f0/d1cb59f0_page13_visual2.png",
+      "set_title": "Q45–Q66 | 40 Minutes | MCQ: Q45–Q58 | TITA: Q59–Q66",
+      "question_range": {
+        "start": 45,
+        "end": 66
+      },
+      "primary_question_number": "45",
+      "used_by_questions": [
+        "45",
+        "46",
+        "47",
+        "48",
+        "49",
+        "50",
+        "51",
+        "52",
+        "53",
+        "54",
+        "55",
+        "56",
+        "57",
+        "58",
+        "59",
+        "60",
+        "61",
+        "62",
+        "63",
+        "64",
+        "65",
+        "66"
+      ],
+      "instruction_text": "Q45–Q66 | 40 Minutes | MCQ: Q45–Q58 | TITA: Q59–Q66",
+      "mapping_reason": "Set-based mapping from Q45–Q66",
+      "confidence": 0.93,
+      "metadata": {
+        "detected_type": "pie_chart",
+        "possible_subject": "Mathematics",
+        "possible_topic": "Calculus/Algebra",
+        "contains": [
+          "slices",
+          "labels",
+          "percentages"
+        ],
+        "labels_detected": [
+          "If log",
+          "If",
+          "Algebra",
+          "5x",
+          "2ot2",
+          "then x ex",
+          "Q51-Q55",
+          "Cc",
+          "Functions",
+          "Q50",
+          "AY _2",
+          "512",
+          "and B are roots of 2x",
+          "Q51",
+          "log",
+          "Difficulty"
+        ],
+        "text_inside_image": "Q50. If log, (log, (log, x)) = 1, then x ex\n(A) 512\n(B) 2°\n(Cc) 2ot2\n(D) 3°\n\nDifficulty: +e\n\nAlgebra & Functions (Q51-Q55)\n\nQ51. If « and B are roots of 2x? — 5x +\nAY _2",
+        "question_dependency": "required_to_solve",
+        "complexity_level": "high",
+        "confidence": 0.8
+      }
+    },
+    {
+      "asset_id": "d1cb59f0_page14_visual1",
+      "page_number": 14,
+      "asset_type": "pie_chart",
+      "image_path": "/outputs/d1cb59f0/d1cb59f0_page14_visual1.png",
+      "set_title": "Q45–Q66 | 40 Minutes | MCQ: Q45–Q58 | TITA: Q59–Q66",
+      "question_range": {
+        "start": 45,
+        "end": 66
+      },
+      "primary_question_number": "45",
+      "used_by_questions": [
+        "45",
+        "46",
+        "47",
+        "48",
+        "49",
+        "50",
+        "51",
+        "52",
+        "53",
+        "54",
+        "55",
+        "56",
+        "57",
+        "58",
+        "59",
+        "60",
+        "61",
+        "62",
+        "63",
+        "64",
+        "65",
+        "66"
+      ],
+      "instruction_text": "Q45–Q66 | 40 Minutes | MCQ: Q45–Q58 | TITA: Q59–Q66",
+      "mapping_reason": "Set-based mapping from Q45–Q66",
+      "confidence": 0.93,
+      "metadata": {
+        "detected_type": "pie_chart",
+        "possible_subject": "Chemistry",
+        "possible_topic": "Chemical Science",
+        "contains": [
+          "slices",
+          "labels",
+          "percentages"
+        ],
+        "labels_detected": [
+          "Geometry",
+          "Only n",
+          "For how many integer values of",
+          "to",
+          "Q56",
+          "Q56-Q58",
+          "If f",
+          "radius",
+          "The number of integer solutions",
+          "All integers",
+          "Q55",
+          "for x",
+          "All integers except n",
+          "No integer values",
+          "x-1",
+          "A right circular cone has base",
+          "n is",
+          "Q54",
+          "then ff",
+          "Q53"
+        ],
+        "text_inside_image": "Q53. The number of integer solutions to |:\n(A) 5\n(B) 6\n(C) 7\n(D) 8\nQ54. If f(x) = (x + 1)/(x — 1) for x #1, then ff\n(A) x\n(B) 1/x\n(C) (x+1)/(x-1)\n(D) (x-1)/(x+1)\nQ55. For how many integer values of n is\n(A) All integers except n = 3\n(B) All integers\n(C) Only n=0, #1, #2\n(D) No integer values\nGeometr",
+        "question_dependency": "required_to_solve",
+        "complexity_level": "high",
+        "confidence": 0.8
+      }
+    },
+    {
+      "asset_id": "d1cb59f0_page15_visual1",
+      "page_number": 15,
+      "asset_type": "pie_chart",
+      "image_path": "/outputs/d1cb59f0/d1cb59f0_page15_visual1.png",
+      "set_title": "Geometry & Mensuration (Q56–Q58)",
+      "question_range": {
+        "start": 56,
+        "end": 58
+      },
+      "primary_question_number": "56",
+      "used_by_questions": [
+        "56",
+        "57",
+        "58"
+      ],
+      "instruction_text": "Geometry & Mensuration (Q56–Q58)",
+      "mapping_reason": "Set-based mapping from Q56–Q58",
+      "confidence": 0.93,
+      "metadata": {
+        "detected_type": "pie_chart",
+        "possible_subject": "Mathematics",
+        "possible_topic": "Geometry",
+        "contains": [
+          "slices",
+          "labels",
+          "percentages"
+        ],
+        "labels_detected": [
+          "B on",
+          "Type In The Answer",
+          "B on day 2",
+          "TITA",
+          "C on day 3",
+          "Q65",
+          "Find the sum of all two-di"
+        ],
+        "text_inside_image": "(B on day 2, C on day 3, B on ¢\n[ TITA — Type In The Answer ]\nQ65. Find the sum of all two-di\n[ TITA — Type In The Answer ]",
+        "question_dependency": "required_to_solve",
+        "complexity_level": "high",
+        "confidence": 0.8
+      }
+    },
+    {
+      "asset_id": "d1cb59f0_page15_visual2",
+      "page_number": 15,
+      "asset_type": "pie_chart",
+      "image_path": "/outputs/d1cb59f0/d1cb59f0_page15_visual2.png",
+      "set_title": "Geometry & Mensuration (Q56–Q58)",
+      "question_range": {
+        "start": 56,
+        "end": 58
+      },
+      "primary_question_number": "56",
+      "used_by_questions": [
+        "56",
+        "57",
+        "58"
+      ],
+      "instruction_text": "Geometry & Mensuration (Q56–Q58)",
+      "mapping_reason": "Set-based mapping from Q56–Q58",
+      "confidence": 0.93,
+      "metadata": {
+        "detected_type": "pie_chart",
+        "possible_subject": "Mathematics",
+        "possible_topic": "Geometry",
+        "contains": [
+          "slices",
+          "labels",
+          "percentages"
+        ],
+        "labels_detected": [
+          "Type In The Answer",
+          "Q61",
+          "TITA",
+          "colours",
+          "q in lowest terms",
+          "Sum of first n terms of ar"
+        ],
+        "text_inside_image": "colours) = p/q in lowest terms.\n[ TITA — Type In The Answer ]\nQ61. Sum of first n terms of ar\n[ TITA — Type In The Answer ]",
+        "question_dependency": "required_to_solve",
+        "complexity_level": "high",
+        "confidence": 0.8
+      }
+    }
+  ]
+}
